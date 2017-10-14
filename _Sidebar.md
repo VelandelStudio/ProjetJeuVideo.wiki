@@ -1,9 +1,20 @@
 ## Home
 
 * [General Content]()
+* [Specifications]()
+* [Kanboard]()
+* [GitFlow]()
+* [Review]()
+
 ## UML
 
 * [General Architecture]()
 * [Entities]()
 * [Status]()
-* [Classes]()
+* [Characters]()
+
+## Concepts
+* [Introduction to Concepts]()
+* [Characters]
+* [Status] 
+* [Projectiles]
