@@ -1,4 +1,4 @@
-## Home
+## **Home**
 
 * [General Content]()
 * [Specifications]()
@@ -6,14 +6,14 @@
 * [GitFlow]()
 * [Review]()
 
-## UML
+## **UML**
 
 * [General Architecture]()
 * [Entities]()
 * [Status]()
 * [Characters]()
 
-## Concepts
+## **Concepts**
 * [Introduction to Concepts]()
 * [Characters]()
 * [Status]()
