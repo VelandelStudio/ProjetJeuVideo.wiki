@@ -15,6 +15,6 @@
 
 ## Concepts
 * [Introduction to Concepts]()
-* [Characters]
-* [Status] 
-* [Projectiles]
+* [Characters]()
+* [Status]()
+* [Projectiles]()
