@@ -7,4 +7,4 @@
 * Entities
 * Status
 * Classes
-1. Fire Mage
+** Fire Mage
