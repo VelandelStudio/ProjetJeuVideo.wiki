@@ -8,4 +8,4 @@
 * Status
 * Classes
 1. Fire Mage
-1.1. test
+1.1 test
