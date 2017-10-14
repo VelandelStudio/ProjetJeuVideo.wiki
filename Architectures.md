@@ -1,2 +1,2 @@
 Regrouper l'ensemble des architecture du jeu.
-[test](http://www.plantuml.com/plantuml/svg/VP4z3i8m38NtdY8I2mZr1Eq2Okc41Bs0QOsm20rAt0XKk3i9uQT1fHxzlTZFBzGmwZrKA8ej0xT6T4aYN5b5jLWteRaudoLXFPrbNnP8ITLnYGUmf5eTyGqQv22A-YiqhDNrI-w9BzYvDbGiAWd6lAOlmU3Rq8GQ5YUuh5eDJAe98oTxgO05Enk5FyM2Z42D4gxPQu8bpIt8Zt_DqzcJp3_Rnyx-KOq4C8ysHKaCy9z4V23z44g7k_1CMTIQQlnZSqWqwDAlUFztVajxQIUzuFCqxLbu0000).
+[test](http://www.onlineinstruments.co.in/assets/images/Online%20Logo_PNG.png).
