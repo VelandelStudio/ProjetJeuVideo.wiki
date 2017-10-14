@@ -6,4 +6,4 @@
 * General Architecture
 * Entities
 * Status
-* [Classes](https://translate.google.fr/?hl=fr#fr/en/architecture)
+* [Classes]()
