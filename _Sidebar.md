@@ -1,3 +1,6 @@
-## Architecture
+##Home
 ***
-* Architecture général
+* General Content
+## UML
+***
+* General Architecture
