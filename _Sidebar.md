@@ -1,7 +1,7 @@
-## [Home]()
+## Home
 
 * [General Content]()
-## [UML]()
+## UML
 
 * [General Architecture]()
 * [Entities]()
