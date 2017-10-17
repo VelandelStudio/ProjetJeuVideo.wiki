@@ -4,3 +4,9 @@ TODO : Find PJV Picture
 2. [What are you going to find here ?]()
 3. [Who are we ?]()
 ***
+
+## What is the Video Game Project ?
+
+## What are you going to find here ?
+
+## Who are we ?
