@@ -10,3 +10,6 @@ TODO : Find PJV Picture
 ## What are you going to find here ?
 
 ## Who are we ?
+DIGRANDE Fabien a.k.a. Shuko83
+NAVARRO Jonathan a.k.a. Myrilandel
+STATHOPULOS Julien a.k.a. Veltouille
