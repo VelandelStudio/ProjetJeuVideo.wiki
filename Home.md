@@ -14,3 +14,6 @@ TODO : Find PJV Picture
 * DIGRANDE Fabien a.k.a. [Shuko83](https://github.com/Shuko83)
 * NAVARRO Jonathan a.k.a. [Myrilandel](https://github.com/Myrilandel)
 * STATHOPULOS Julien a.k.a. [Veltouille](https://github.com/Veltouille)
+
+We all come from France and we develop this project on our free time. We are also developpers in our professional environment.
+If you are a motivated and passionate developper or 3D modeler, feel free to contact us at postmaster@velandelstudio.com
