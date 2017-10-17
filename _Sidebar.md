@@ -1,6 +1,6 @@
 ## **Home**
 
-* [General Content]()
+* [General Content](https://github.com/VelandelStudio/ProjetJeuVideo/wiki)
 * [Specifications]()
 * [Kanboard]()
 * [GitFlow]()
