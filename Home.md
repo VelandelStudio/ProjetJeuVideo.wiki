@@ -3,5 +3,11 @@
 ### Introduction
 This wiki was designed for developpers, by developpers of the Video Game Project.
 We try to store here every informations that can be usefull for our team.
-On this wiki, you will find every elements you need to understand how to be very efficient in our team. 
-<span style="color:blue">some *blue* text</span>.
+On this wiki, you will find all of the elements you need to understand how to be very efficient in our team. 
+In that way, we zlways try to maintain this wiki up to date.
+
+### Who are we ?
+TODO
+
+### What are you going to find here ?
+TODO
