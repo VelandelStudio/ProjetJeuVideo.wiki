@@ -10,6 +10,7 @@ TODO : Find PJV Picture
 ## What are you going to find here ?
 
 ## Who are we ?
+# Velandel Staff :
 * DIGRANDE Fabien a.k.a. [Shuko83](https://github.com/Shuko83)
 * NAVARRO Jonathan a.k.a. [Myrilandel](https://github.com/Myrilandel)
 * STATHOPULOS Julien a.k.a. [Veltouille](https://github.com/Veltouille)
