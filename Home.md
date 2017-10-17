@@ -1,4 +1,4 @@
-![VelandelStudioImage](http://saveabandonedbabies.org/testimonal/submitted-by-one-of-our-dedicated-volunteers/default/)
+![VelandelStudioImage](http://saveabandonedbabies.org/wp-content/uploads/2015/08/default.png)
 
 ### Introduction
 This wiki was designed for developpers, by developpers of the Video Game Project.
