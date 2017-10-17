@@ -1,4 +1,4 @@
-# Welcome to the Video Game Project wiki!
+![VelandelStudioImage](http://saveabandonedbabies.org/testimonal/submitted-by-one-of-our-dedicated-volunteers/default/)
 
 ### Introduction
 This wiki was designed for developpers, by developpers of the Video Game Project.
