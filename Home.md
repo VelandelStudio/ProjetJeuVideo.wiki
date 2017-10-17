@@ -1,16 +1,7 @@
+TODO : Find PJV Picture
 ![VelandelStudioImage](http://saveabandonedbabies.org/wp-content/uploads/2015/08/default.png)
+1. [What is the Video Game Project ?]
+2. [What are you going to find here ?]
+3. [Who are we ?]
 
-### Introduction
-This wiki was designed for developpers, by developpers of the Video Game Project.
-We try to store here every informations that can be usefull for our team.
-On this wiki, you will find all of the elements you need to understand how to be very efficient in our team. 
-In that way, we zlways try to maintain this wiki up to date.
-
-### What is the Video Game Project ?
-
-### Who are we ?
-TODO
-
-### What are you going to find here ?
-TODO
 
