@@ -1,8 +1,8 @@
 TODO : Find PJV Picture
 ![VelandelStudioImage](http://saveabandonedbabies.org/wp-content/uploads/2015/08/default.png)
-1. [What is the Video Game Project ?]()
-2. [What are you going to find here ?]()
-3. [Who are we ?]()
+1. [What is the Video Game Project ?](https://github.com/VelandelStudio/ProjetJeuVideo/wiki#what-is-the-video-game-project-)
+2. [What are you going to find here ?](https://github.com/VelandelStudio/ProjetJeuVideo/wiki#what-are-you-going-to-find-here-)
+3. [Who are we ?](https://github.com/VelandelStudio/ProjetJeuVideo/wiki#who-are-we-)
 ***
 
 ## What is the Video Game Project ?
