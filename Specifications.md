@@ -1,6 +1,6 @@
 1. [Genral Content]()
-2.
-3.
+2. [Talk, Vote, Sprint !]()
+3. [Planning Poker]()
 4. [Current Specifications link]()
 
 ## General Content
