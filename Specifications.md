@@ -14,8 +14,8 @@ In order to develop the project as well as possible, we should always follow the
 
 ## _Talk, Vote, Sprint !_
 The project is designed around the three words "_Talk_", "_Vote_" and "_Sprint !_".
-* _Talk_: Every developpers must expose ideas of new features or enhancements.
-* _Vote_: Every developpers must vote for the new features we are going to develop.
+* _Talk_ : Every developpers must expose ideas of new features or enhancements.
+* _Vote_ : Every developpers must vote for the new features we are going to develop.
 * _Sprint !_ : Every developpers must ...develop.
 
 In order to never stop the developpement and the Talk sessions, we adopted the following pattern of work.
