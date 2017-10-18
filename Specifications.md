@@ -13,5 +13,12 @@ In order to develop the project as well as possible, we should always follow the
 * After the sprint, we can reverse some features in the next sprint and if the reverse is accepted during the Planning Poker.
 
 ## Talk, Vote, Sprint !
-The project is designed by every body in the team. This means that every developpers must expose ideas of new features or enhancements.
+The project is designed around the three words "Talk", "Vote" and "Sprint !".
+* Talk : Every developpers must expose ideas of new features or enhancements.
+* Vote : Every developpers must vote for the new features we are going to develop.
+* Sprint ! : Every developpers must ...develop.
+
+In order to never stop the developpement and the Talk sessions, we try to discuss around new features during the current sprint. 
 ![DeroulementProject](https://img15.hostingpics.net/pics/492711SprintSchem.png)
+ Ideas must be discussed during the weekly meeting (also called Talk sessions). In order to not break the developement, we try to talk about new features during the current sprint. This aims to have a new sprint phase ready once the current one is ended. 
+When the current 
