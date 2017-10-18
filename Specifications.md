@@ -12,7 +12,7 @@ In order to develop the project as well as possible, we should always follow the
 * Once tasks are fixed, the KanBoard must be updated with the new tasks.
 * After the sprint, we can reverse some features in the next sprint and if the reverse is accepted during the Planning Poker.
 
-## Talk, Vote, Sprint !
+## _Talk, Vote, Sprint !_
 The project is designed around the three words "Talk", "Vote" and "Sprint !".
 * Talk : Every developpers must expose ideas of new features or enhancements.
 * Vote : Every developpers must vote for the new features we are going to develop.
