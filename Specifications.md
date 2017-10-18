@@ -1,9 +1,10 @@
-1. [Genral Content](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Specifications#general-content)
+## Content
+1. [Genral](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Specifications#general-content)
 2. [Talk, Vote, Sprint !](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Specifications#talk-vote-sprint-)
 3. [Planning Poker]()
 4. [Current Specifications link]()
-
-## General Content
+***
+## General
 In order to develop the project as well as possible, we should always follow the specifications which evolves during the weekly meetings. The Specifications evolutions must follow some rules : 
 
 * The specifications must be updated each weaks or, at least, after each sprint. 
