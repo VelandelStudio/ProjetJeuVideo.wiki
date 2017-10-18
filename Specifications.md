@@ -4,7 +4,7 @@
 4. [Current Specifications link]()
 
 ## General Content
-In order to develop the project as well as possible, we should always follow the specifications which evolves during the weekly meetings. The Specifications evolutions must follow some rules :+1: 
+In order to develop the project as well as possible, we should always follow the specifications which evolves during the weekly meetings. The Specifications evolutions must follow some rules : 
 
 * The specifications must be updated each weaks or, at least, after each sprint. 
 * The Specifications are decided by the entire team and tasks are planned with a Planning Poker (revisisted).
