@@ -3,7 +3,7 @@
 2. [Talk, Vote, Sprint !](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Specifications#talk-vote-sprint-)
 3. [Planning Poker]()
 4. [Current Specifications link]()
-***
+
 ## General
 In order to develop the project as well as possible, we should always follow the specifications which evolves during the weekly meetings. The Specifications evolutions must follow some rules : 
 
