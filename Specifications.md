@@ -4,7 +4,12 @@
 4. [Current Specifications link]()
 
 ## General Content
-In order to develop the project as well as possible, we should always follow the specifications which evolves during the weekly meetings. The specifications must be updated each weaks or, at least, after each sprint. 
-The Specifications are decided by the entire team and tasks are planned with a planning poker (revisisted). Once it is done, these tasks can not be canceled or re-sheduled during the sprint.
+In order to develop the project as well as possible, we should always follow the specifications which evolves during the weekly meetings. The Specifications evolutions must follow some rules :+1: 
+
+* The specifications must be updated each weaks or, at least, after each sprint. 
+* The Specifications are decided by the entire team and tasks are planned with a Planning Poker (revisisted).
+* After the Planning Poker,these tasks can not be canceled or re-sheduled during the sprint.
+* Once tasks are fixed, the KanBoard must be updated with the new tasks.
+* After the sprint, we can reverse some features in the next sprint and if the reverse is accepted during the Planning Poker.
 
  
