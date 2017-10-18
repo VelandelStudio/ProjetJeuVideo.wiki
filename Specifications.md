@@ -12,4 +12,6 @@ In order to develop the project as well as possible, we should always follow the
 * Once tasks are fixed, the KanBoard must be updated with the new tasks.
 * After the sprint, we can reverse some features in the next sprint and if the reverse is accepted during the Planning Poker.
 
- 
+## Talk, Vote, Sprint !
+The project is designed by every body in the team. This means that every developpers must expose ideas of new features or enhancements.
+![DeroulementProject](https://img15.hostingpics.net/pics/492711SprintSchem.png)
