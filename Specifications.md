@@ -1,5 +1,5 @@
-1. [Genral Content]()
-2. [Talk, Vote, Sprint !]()
+1. [Genral Content](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Specifications#general-content)
+2. [Talk, Vote, Sprint !](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Specifications#talk-vote-sprint-)
 3. [Planning Poker]()
 4. [Current Specifications link]()
 
