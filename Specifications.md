@@ -1,4 +1,4 @@
-## Content
+## Content - This Section is a work in a progress.
 1. [Genral](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Specifications#general-content)
 2. [_Talk, Vote, Sprint !_](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Specifications#talk-vote-sprint-)
 3. [Planning Poker]()
@@ -38,4 +38,5 @@ The Planning Poker is a game that occurs at every end of sprints. It allows us t
 * After the second vote, unanimously voted tasks are automatically choosen, followed by tasks with the bigger score.
 
 The following picture shows an exemple of Planning Poker :+1: 
-![PlanningPoker1](https://img4.hostingpics.net/pics/593123PlanningPoker.png)
+![PlanningPoker1](https://img4.hostingpics.net/pics/136324PlanningPoker.png)
+![PlanningPoker2](https://img4.hostingpics.net/pics/459063PlanningPoker2.png)
