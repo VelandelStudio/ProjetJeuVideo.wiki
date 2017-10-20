@@ -1,4 +1,4 @@
-## Content - This Section is a work in a progress.
+## Content.
 1. [General](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Specifications#general-content)
 2. [_Talk, Vote, Sprint !_](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Specifications#talk-vote-sprint-)
 3. [Planning Poker](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Specifications#planning-poker)
