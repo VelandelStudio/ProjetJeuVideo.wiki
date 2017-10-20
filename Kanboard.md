@@ -11,8 +11,9 @@ Our team contains few people so we tried to adapt the KanBan method to fit with 
 ## Basic rules of KB
 **TODO : Add the basic rules of KB** 
 For more informations on the utilisation of the KanBoard, please, follow the following links
-1.[Create tasks and sub-tasks]() - **Warning : Broken Link : Work in progress** 
-2.[Tasks evolution over time]() - **Warning : Broken Link : Work in progress**  
-3.[Link tasks]() - **Warning : Broken Link : Work in progress** 
+
+* [Create tasks and sub-tasks]() - **Warning : Broken Link : Work in progress** 
+* [Tasks evolution over time]() - **Warning : Broken Link : Work in progress**  
+* [Link tasks]() - **Warning : Broken Link : Work in progress** 
 ## Work in team with KB
 **TODO : Add the different ways to use our KB** 
