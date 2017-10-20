@@ -48,4 +48,3 @@ The Planning Poker is a game that occurs at every end of sprints. It allows us t
 ![PlanningPoker4](https://img4.hostingpics.net/pics/611494PlanningPoker4.png)
 * We vote again with the remaining tokens.
 * After the second vote, unanimously voted tasks are automatically choosen, followed by tasks with the bigger score.
-
