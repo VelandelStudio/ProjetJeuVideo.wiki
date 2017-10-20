@@ -32,6 +32,7 @@ The Planning Poker is a game that occurs at every end of sprints. It allows us t
 
 * Someone in the team is choosen to remind us the tasks we talked about during the previous Talk sessions.
 * We all take three tokens with a value of 1,3 and 5 points. 
+* After the Planning only 3 tasks will be choosen.
 ***
 ![PlanningPoker2](https://img4.hostingpics.net/pics/331217PlanningPoker2.png)
 * We secretely vote for features we want to develop (3 tokens so 3 features max for each dev). 
