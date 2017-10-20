@@ -1,21 +1,21 @@
 ## **Home**
 
-* [General Content](https://github.com/VelandelStudio/ProjetJeuVideo/wiki)
-* [Getting Started](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Getting-Started)
-* [Specifications](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Specifications)
-* [Kanboard](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Kanboard)
-* [GitFlow](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/GitFlow)
-* [Review](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Review)
+* [General Content - Work In Progress](https://github.com/VelandelStudio/ProjetJeuVideo/wiki)
+* [Getting Started - TODO](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Getting-Started)
+* [Specifications - Review In Progress](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Specifications)
+* [Kanboard - Work In Progress](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Kanboard)
+* [GitFlow - TODO](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/GitFlow)
+* [Review - TODO](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Review)
 
 ## **UML**
 
-* [General Architecture](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/General-Architecture)
-* [Entities](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Entities)
-* [Status](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Status)
-* [Characters](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Characters)
+* [General Architecture - TODO](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/General-Architecture)
+* [Entities - TODO](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Entities)
+* [Status - TODO](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Status)
+* [Characters - TODO](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Characters)
 
 ## **Concepts**
-* [Introduction to Concepts](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Introduction-to-Concepts)
-* [Characters](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/CharactersConcept)
-* [Status](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/StatusConcept)
-* [Projectiles](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/ProjectilesConcept)
+* [Introduction to Concepts - TODO](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Introduction-to-Concepts)
+* [Characters - TODO](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/CharactersConcept)
+* [Status - TODO](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/StatusConcept)
+* [Projectiles - TODO](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/ProjectilesConcept)
