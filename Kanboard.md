@@ -5,5 +5,6 @@
 4. [KanBoard Link](https://velandelstudio.com/)
 
 ## General
+The Velandel Staff is working with an Agile Methodology using the KanBan method, associated with [Kanboard] (https://kanboard.net/), created by [F. GUILLOT](https://github.com/fguillot).
 ## Basic rules of KB
 ## Work in team with KB
