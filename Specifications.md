@@ -44,7 +44,7 @@ The Planning Poker is a game that occurs at every end of sprints. It allows us t
 * If a task was unanimously voted, the tokens used on this task are removed from the game and placed to the center of the table.
 * For each task that were not unanimously voted we discuss around this and try to understand why we should or should not do these tasks
 ***
-
+![PlanningPoker4](https://img4.hostingpics.net/pics/611494PlanningPoker4.png)
 * We vote again with the remaining tokens.
 * After the second vote, unanimously voted tasks are automatically choosen, followed by tasks with the bigger score.
 
