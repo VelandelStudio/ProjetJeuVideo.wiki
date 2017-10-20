@@ -10,8 +10,8 @@ The Velandel Staff is working with an Agile Methodology using the KanBan method,
 Our team contains few people so we tried to adapt the KanBan method to fit with our constraints. 
 ## Basic rules of KB
 **TODO : Add the basic rules of KB** 
-For more informations on the utilisation of the KanBoard, please, follow the following links
 
+For more informations on the utilisation of the KanBoard, please, follow the following links :
 * [Create tasks and sub-tasks]() - **Warning : Broken Link : Work in progress** 
 * [Tasks evolution over time]() - **Warning : Broken Link : Work in progress**  
 * [Link tasks]() - **Warning : Broken Link : Work in progress** 
