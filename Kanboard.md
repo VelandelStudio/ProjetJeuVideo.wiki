@@ -9,12 +9,14 @@ The Velandel Staff is working with an Agile Methodology using the KanBan method,
 
 Our team contains few people so we tried to adapt the KanBan method to fit with our constraints. 
 
-## Basic rules and Life Cucle of Tasks
-We have fixed some rules to work in team with our Kanboard. 
+## Basic rules and Life Cycle of Tasks
+// TODO : Basic Introduction of Basic rules and Life Cycle of Tasks Section
 
-**But the most important is : _"For everything you are doing, you must have a task associated to it."_**
+**The most important is : _"For everything you are working on, you must have a task associated to it."_**
 
 This rule is very important because it allows us to know what everybody is doing and what has already be done in the project. We also have simple rules of the utilisation of the kanboard which are described below.
+
+//TODO : Life Cycle of Tasks rules
 
 For more informations on the utilisation of the KanBoard, please, follow the following links :
 * [Create tasks and sub-tasks]() - **Warning : Broken Link : Work in progress** 
