@@ -27,6 +27,6 @@ For more informations on the utilisation of the KanBoard, please, follow the fol
 
 2. **Work Together :** If you see that a co-worker is working on something you worked on, ask if he needs help. Try to be aware of everything other people are working on by taking a look on every tasks and every comments.
 
-3. **Think to other:** When you are working on a task, you are taking a slot in a column. Be sure that you are in a the good column and do not begin many tasks at the same time. In this way, the board won't be blocked and everybody will have enough space to work in every columns.
+3. **Think to other :** When you are working on a task, you are taking a slot in a column. Be sure that you are in a the good column and do not begin many tasks at the same time. In this way, the board won't be blocked and everybody will have enough space to work in every columns.
 
 4. **Make it Live ! :** If Unity and Git are like Heart and Brain of this project, we can say that the Kanboard is its lungs. We can not make this project live if the Kanboard is dead. Make it live, create tasks, make them move and communicate with comments and chat to make sure we are moving in the good direction.
