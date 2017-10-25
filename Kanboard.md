@@ -10,22 +10,44 @@ The Velandel Staff is working with an Agile Methodology using the KanBan method,
 Our team contains few people so we tried to adapt the KanBan method to fit with our constraints. 
 
 ## Basic rules and Life Cycle of Tasks
-// TODO : Basic Introduction of Basic rules and Life Cycle of Tasks Section
-
+It is important to understand how the Kanboard works in order to use it effectively. We have fixed some rules to make its utilisation easier.
 **The most important is : _"For everything you are working on, you must have a task associated to it."_**
 
-This rule is very important because it allows us to know what everybody is doing and what has already be done in the project. We also have simple rules of the utilisation of the kanboard which are described below.
+This rule is very important because it allows us to know what everybody is doing and what has already be done in the project.
+// TODO Section on the KB main configuration : Swimalanes and Columns.
 
-//TODO : Life Cycle of Tasks rules
+***
 
-For more informations on the utilisation of the KanBoard, please, follow the following links :
-* [Create tasks and sub-tasks]() - **Warning : Broken Link : Work in progress** 
+We also have simple rules to describe the Life Cycle of Tasks in the section below.
+
+### Step 1 : Create a task. 
+Keep in mind something when you create a task : Is it really useful ? 
+Our objective is too have as many tasks as possible but theses tasks must have a real interest inside the project.
+Then, think about the scope of your task : Is it too large ? Is it too small ? We usually try to create tasks that are achievable in 1hour to 20 hours. 
+* If your task is smaller, try to think how you can include it in another task.
+* If your task is bigger, try to split it into smaller tasks.
+
+Finally, you should always keep in mind that freshly created tasks should stay in the "Waiting" column until we decide together to start them.
+For more informations, please read how to [Create tasks and sub-tasks - **Warning : Broken Link : Work in progress**]()  page.
+
+### Step 2 : Moving a task from colum to column. 
+The life cycle of a task is really easy. Once created, it passes through every columns, from the "Waiting" one to the "Finished" one. Every time you switch a task from a column to the next one, you notice the entire team that your reached the objective of the column it was place in. These objectives can be decribes as following : 
+* Waiting -> Ready : The team decided that this task is useful and ready to be developped. It has enough elements in the description to be be completed with no issues.
+* Ready -> In Development : You decided to take this task and develop it. At this moment the task should be assigned to you or another developer.
+* In Development -> Comments : You finished to develop the feature and your now ready to comment your code. A good practice is to comment every Classes and every method. Try to not put comments inside code blocks. 
+* Comments -> Tests : You finished to comment your code. Now you are ready to test your feature in a closed space (personal scene) with the least possible elements.
+* Tests -> Pre-Production : All your tests passed, your are now ready to test your feature with the entire game. Please remember that if you encounter an error during your tests or your pre-production tests, you can update your code without make the task go back to develop. Remember that a task should never go back on board.
+* Pre-Production -> Finished : Your task is over and you made a pull request on Git with this task inside. Do not mark the task as terminated until the pull request is approved by the team.
+
+### Step 3 : Moving a task from colum to column. 
+
+For more informations on the utilisation of the KanBoard, please, follow the following links :+1: 
 * [Tasks evolution over time]() - **Warning : Broken Link : Work in progress**  
 * [Link tasks]() - **Warning : Broken Link : Work in progress** 
 
 ## Work in team with KB
+The Kanboard was designed to work in team. But you have to keep in mind some elements to work effectively with your co-workers. 
 
-// TODO : Basic Introduction of Work in team with KB Section
 1. **Be Explicit :** When you create or work on a task, please, add more details as you can. If someone else is going to work on this task he must have all elements he need to be efficient.
 
 2. **Work Together :** If you see that a co-worker is working on something you worked on, ask if he needs help. Try to be aware of everything other people are working on by taking a look on every tasks and every comments.
