@@ -8,17 +8,33 @@
 The Velandel Staff is working with an Agile Methodology using the KanBan method, associated with [Kanboard](https://kanboard.net/), created by [F. GUILLOT](https://github.com/fguillot). The KanBan method allows us to be more reactive, agile and increases the communication inside the team. Moreover, this method allows us to know who is working on what and follow the evolution of every new feature.
 
 Our team contains few people so we tried to adapt the KanBan method to fit with our constraints. 
-
 ## Basic rules and Life Cycle of Tasks
 It is important to use the Kanboard effectively and we have fixed some rules to make its utilisation easier.
 
 **The most important is : _"For everything you are working on, you must have a task associated to it."_**
 
 This rule is very important because it allows us to know what everybody is doing and what has already be done in the project. But first of all, you have to understand how a Kanboard works.
+![KB General](https://img4.hostingpics.net/pics/68961134KB.png)
 
-### Swimlanes ///TODO
-### Columns ///TODO
+### Tasks ///TODO
+### Swimlanes  ///In Progress
+Swimlanes are different sections (lines) for the project. They are 4 differents swimlanes with associated tasks in our project.
 
+* **Emergency Swimlane :**<br>
+* **Project Swimlane :**<br>
+* **Environment Project Swimlane :**<br>
+* **Modelisation Swimlane :**<br>
+
+### Columns ///In Progress
+Columns are the different steps that a task must pass to be closed. They are 7 differents swimlanes with associated tasks in our project.
+
+* **Waiting :**<br>
+* **Ready :**<br>
+* **In Development :**<br>
+* **Tests :**<br>
+* **Comments :**<br>
+* **Pre-Production :**<br>
+* **Finished :**<br>
 ***
 
 We also have simple rules to describe the Life Cycle of Tasks in the section below.
@@ -39,12 +55,12 @@ The life cycle of a task is really easy. Once created, it passes through every c
 The team decided that this task is useful and ready to be developped. It has enough elements in the description to be be completed with no issues.
 * **_Ready_ --> _In Development_ :** <br>
 You decided to take this task and develop it. At this moment the task should be assigned to you or another developer.
-* **_In Development_ --> _Comments_ :** <br>
-You finished to develop the feature and your now ready to comment your code. A good practice is to comment every Classes and every method. Try to not put comments inside code blocks. 
-* **_Comments_ --> _Tests_ :** <br>
-You finished to comment your code. Now you are ready to test your feature in a closed space (personal scene) with the least possible elements.
-* **_Tests_ --> _Pre-Production_ :** <br>
-All your tests passed, your are now ready to test your feature with the entire game. Please remember that if you encounter an error during your tests or your pre-production tests, you can update your code without make the task go back to develop. Remember that a task should never go back on board.
+* **_In Development_ --> _Tests_ :** <br>
+You finished to develop the feature and now you are ready to test your feature in a closed space (personal scene) with the least possible elements. 
+* **_Tests_ --> _Comments_ :** <br>
+All your tests passed, your are now ready to comment your code. A good practice is to comment every Classes and every method. Try to not put comments inside code blocks. 
+* **_Comments_ --> _Pre-Production_ :** <br>
+You finished to comment your code. Now you are ready to test your feature with the entire game. Please remember that if you encounter an error during your tests or your pre-production tests, you can update your code without make the task go back to develop. Remember that a task should never go back on board.
 * **_Pre-Production_ --> _Finished_ :** <br>
 Your task is over and you made a pull request on Git with this task inside. Do not mark the task as terminated until the pull request is approved by the team.
 
