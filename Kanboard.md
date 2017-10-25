@@ -33,17 +33,16 @@ For more informations, please read how to [Create tasks and sub-tasks - **Warnin
 ### Step 2 : Moving a task from colum to column. 
 The life cycle of a task is really easy. Once created, it passes through every columns, from the "Waiting" one to the "Finished" one. Every time you switch a task from a column to the next one, you notice the entire team that your reached the objective of the column it was place in. These objectives can be decribes as following : 
 * Waiting -> Ready : The team decided that this task is useful and ready to be developped. It has enough elements in the description to be be completed with no issues.
-* Ready -> In Development : You decided to take this task and develop it. At this moment the task should be assigned to you or another developer.
-* In Development -> Comments : You finished to develop the feature and your now ready to comment your code. A good practice is to comment every Classes and every method. Try to not put comments inside code blocks. 
-* Comments -> Tests : You finished to comment your code. Now you are ready to test your feature in a closed space (personal scene) with the least possible elements.
-* Tests -> Pre-Production : All your tests passed, your are now ready to test your feature with the entire game. Please remember that if you encounter an error during your tests or your pre-production tests, you can update your code without make the task go back to develop. Remember that a task should never go back on board.
-* Pre-Production -> Finished : Your task is over and you made a pull request on Git with this task inside. Do not mark the task as terminated until the pull request is approved by the team.
-
-### Step 3 : Moving a task from colum to column. 
+* Ready --> In Development : You decided to take this task and develop it. At this moment the task should be assigned to you or another developer.
+* In Development --> Comments : You finished to develop the feature and your now ready to comment your code. A good practice is to comment every Classes and every method. Try to not put comments inside code blocks. 
+* Comments --> Tests : You finished to comment your code. Now you are ready to test your feature in a closed space (personal scene) with the least possible elements.
+* Tests --> Pre-Production : All your tests passed, your are now ready to test your feature with the entire game. Please remember that if you encounter an error during your tests or your pre-production tests, you can update your code without make the task go back to develop. Remember that a task should never go back on board.
+* Pre-Production --> Finished : Your task is over and you made a pull request on Git with this task inside. Do not mark the task as terminated until the pull request is approved by the team.
 
 For more informations on the utilisation of the KanBoard, please, follow the following links :+1: 
 * [Tasks evolution over time]() - **Warning : Broken Link : Work in progress**  
-* [Link tasks]() - **Warning : Broken Link : Work in progress** 
+* [Link tasks and Important tasks]() - **Warning : Broken Link : Work in progress** 
+* [Comment your tasks]() - **Warning : Broken Link : Work in progress** 
 
 ## Work in team with KB
 The Kanboard was designed to work in team. But you have to keep in mind some elements to work effectively with your co-workers. 
