@@ -8,14 +8,13 @@
 The Velandel Staff is working with an Agile Methodology using the KanBan method, associated with [Kanboard](https://kanboard.net/), created by [F. GUILLOT](https://github.com/fguillot). The KanBan method allows us to be more reactive, agile and increases the communication inside the team. Moreover, this method allows us to know who is working on what and follow the evolution of every new feature.
 
 Our team contains few people so we tried to adapt the KanBan method to fit with our constraints. 
-## Basic rules of KB
+
+## Basic rules and Life Cucle of Tasks
 We have fixed some rules to work in team with our Kanboard. 
 
 **But the most important one is that : _"For everything you are doing, you must have a task associated to it."_**
 
 This rule is very important because it allows us to know what everybody is doing and what has already be done in the project. We also have simple rules of the utilisation of the kanboard which are described below.
-
-
 
 For more informations on the utilisation of the KanBoard, please, follow the following links :
 * [Create tasks and sub-tasks]() - **Warning : Broken Link : Work in progress** 
@@ -23,6 +22,8 @@ For more informations on the utilisation of the KanBoard, please, follow the fol
 * [Link tasks]() - **Warning : Broken Link : Work in progress** 
 
 ## Work in team with KB
+
+// TODO : Basic Introduction of Work in team with KB Section
 1. **Be Explicit :** When you create or work on a task, please, add more details as you can. If someone else is going to work on this task he must have all elements he need to be efficient.
 
 2. **Work Together :** If you see that a co-worker is working on something you worked on, ask if he needs help. Try to be aware of everything other people are working on by taking a look on every tasks and every comments.
