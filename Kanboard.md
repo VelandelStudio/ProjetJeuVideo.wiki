@@ -9,11 +9,24 @@ The Velandel Staff is working with an Agile Methodology using the KanBan method,
 
 Our team contains few people so we tried to adapt the KanBan method to fit with our constraints. 
 ## Basic rules of KB
-**TODO : Add the basic rules of KB** 
+We have fixed some rules to work in team with our Kanboard. 
+
+**But the most important one is that : _"For everything you are doing, you must have a task associated to it."_**
+
+This rule is very important because it allows us to know what everybody is doing and what has already be done in the project. We also have simple rules of the utilisation of the kanboard which are described below.
+
+
 
 For more informations on the utilisation of the KanBoard, please, follow the following links :
 * [Create tasks and sub-tasks]() - **Warning : Broken Link : Work in progress** 
 * [Tasks evolution over time]() - **Warning : Broken Link : Work in progress**  
 * [Link tasks]() - **Warning : Broken Link : Work in progress** 
+
 ## Work in team with KB
-**TODO : Add the different ways to use our KB** 
+1. **Be Explicit :** When you create or work on a task, please, add more details as you can. If someone else is going to work on this task he must have all elements he need to be efficient.
+
+2. **Work Together :** If you see that a co-worker is working on something you worked on, ask if he needs help. Try to be aware of everything other people are working on by taking a look on every tasks and every comments.
+
+3. **Think to other:** When you are working on a task, you are taking a slot in a column. Be sure that you are in a the good column and do not begin many tasks at the same time. In this way, the board won't be blocked and everybody will have enough space to work in every columns.
+
+4. **Make it Live ! :** If Unity and Git are like Heart and Brain of this project, we can say that the Kanboard is its lungs. We can not make this project live if the Kanboard is dead. Make it live, create tasks, make them move and communicate with comments and chat to make sure we are moving in the good direction.
