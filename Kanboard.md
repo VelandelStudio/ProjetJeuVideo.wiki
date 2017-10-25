@@ -12,7 +12,7 @@ Our team contains few people so we tried to adapt the KanBan method to fit with 
 ## Basic rules and Life Cucle of Tasks
 We have fixed some rules to work in team with our Kanboard. 
 
-**But the most important one is that : _"For everything you are doing, you must have a task associated to it."_**
+**But the most important is : _"For everything you are doing, you must have a task associated to it."_**
 
 This rule is very important because it allows us to know what everybody is doing and what has already be done in the project. We also have simple rules of the utilisation of the kanboard which are described below.
 
