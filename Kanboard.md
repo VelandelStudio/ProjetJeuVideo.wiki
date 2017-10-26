@@ -33,7 +33,7 @@ This swimlane is reserved to our graphic designers. It contains all tasks direct
 When you create a task, please, be sure to put it in the correct swimlane. This is very important because some tasks will not be threated (a dev' may never take a look at the **Modelisation Swimlane** for example).
 
 ### Columns
-Columns are the different steps that a task must pass to be closed. 
+Columns are the different steps that a task must pass to be closed. In accordance with the KanBan method rules. Some columns have limited slots to keep control on what we are doind. You should never add a task to a column that has already reached her maximum threshold.
 They are 7 differents swimlanes with associated tasks in our project.
 
 * **Waiting:** _Unlimited Slots_<br>
