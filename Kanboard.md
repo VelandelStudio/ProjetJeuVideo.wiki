@@ -36,13 +36,21 @@ When you create a task, please, be sure to put it in the correct swimlane. This 
 Columns are the different steps that a task must pass to be closed. 
 They are 7 differents swimlanes with associated tasks in our project.
 
-* **Waiting:**<br>
-* **Ready:**<br>
-* **In Development:**<br>
-* **Tests:**<br>
-* **Comments:**<br>
-* **Pre-Production:**<br>
-* **Finished:**<br>
+* **Waiting:** _Unlimited Slots_<br>
+This column should be the cradle of all our tasks. A task in this column was created little time ago and we should talk about it. Some "obvious" task such as bug fix or minor fixes, can be switched from **Waiting**to **Ready** immediately but should not become usual.
+* **Ready:** _5 Slots_<br>
+Tasks in this column are ready to be developped. It has enough elements in the description to be understadable easily and it is a usefull task for the project.
+* **In Development:** 5 Slots<br>
+At this point every task must have someone assigned to it. A task in this column is in the development process. 
+* **Tests:** _3 Slots_<br>
+Tasks in this column are currently in a kind of unit test. You should try to test your fresh feature with the least possible elements in order to understand why is it working so well !
+* **Comments:** 3 _Slots_<br>
+The **Comments** column is probably one of the most important. It allows us to have free official time to comment our code. What a wonderful idea don't you think ? Keep in mind that comments are a key in the development process. It allows us to be very effective.
+* **Pre-Production:** _1 Slot_<br>
+The **Pre-production** column is a little bit harder to understand. It contains tasks that are tested in the production scene. In that way, we can see how a new feature is interracting with all of the elements of the game. This column can only contains one task inside. The idea is to have a maximum of control on the test. The less feature you are testing at the same time, the less side effect you will encounter. Please, try to respect this rule and only test features one by one in this column.   
+* **Finished:** _Unlimited Slots_<br>
+Tasks is this column have finished theirs courses. You should close task only once they have been approved in a pull request on git. Good job !
+A good practice is also to wait for the Weekly Metting before closing a task. In this way, we can all see what we did during the past week.
 
 Keep in mind that a task must starts her life in the **Waiting** column and end it in the **Finished** one. It also must 
 cross all the column and can not come back in one of the previous column it has already crossed. The kanboard is a oneway road, from left to right.
@@ -65,7 +73,7 @@ The life cycle of a task is really easy. Once created, it passes through every c
 * **_Waiting_ --> _Ready_:** <br>
 The team decided that this task is useful and ready to be developped. It has enough elements in the description to be be completed with no issues.
 * **_Ready_ --> _In Development_:** <br>
-You decided to take this task and develop it. At this moment the task should be assigned to you or another developer.
+You decided to take this task and develop it. 
 * **_In Development_ --> _Tests_:** <br>
 You finished to develop the feature and now you are ready to test your feature in a closed space (personal scene) with the least possible elements. 
 * **_Tests_ --> _Comments_:** <br>
