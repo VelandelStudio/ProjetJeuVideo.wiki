@@ -2,7 +2,7 @@
 
 * [General Content - Work In Progress](https://github.com/VelandelStudio/ProjetJeuVideo/wiki)
 * [Getting Started - TODO](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Getting-Started)
-* [Specifications - Review In Progress](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Specifications)
+* [Specifications - DONE](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Specifications)
 * [Kanboard - Work In Progress](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Kanboard)
 * [GitFlow - TODO](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/GitFlow)
 * [Review - TODO](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Review)
