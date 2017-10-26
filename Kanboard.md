@@ -17,7 +17,8 @@ This rule is very important because it allows us to know what everybody is doing
 ![KB General](https://img4.hostingpics.net/pics/68961134KB.png)
 
 ### Tasks ///TODO
-### Swimlanes  ///In Progress
+
+### Swimlanes
 Swimlanes are different sections (lines) for the project. When you create a new task, you have to choose is which swimlane you want to put it. They are 4 differents swimlanes with associated tasks in our project.
 
 * **Emergency Swimlane:**<br>
@@ -27,9 +28,13 @@ This is the basic swimlane of the project. This swimlane is used by developpers.
 * **Environment Project Swimlane:**<br>
 This swimlane is a little bit special. It is a swimlane made by developpers and for developpers. Here, we create tasks that allows us to enhance the environment of the project which is associatated to our tools, or the server or the Kanboard itself. These tasks are very importants because they aim to help us in the project swimlane.
 * **Modelisation Swimlane:**<br>
-///Todo
-### Columns ///In Progress
-Columns are the different steps that a task must pass to be closed. They are 7 differents swimlanes with associated tasks in our project.
+This swimlane is reserved to our graphic designers. It contains all tasks directly linked to the 3D models, animation, textures etc..
+
+When you create a task, please, be sure to put it in the correct swimlane. This is very important because some tasks will not be threated (a dev' may never take a look at the **Modelisation Swimlane** for example).
+
+### Columns
+Columns are the different steps that a task must pass to be closed. 
+They are 7 differents swimlanes with associated tasks in our project.
 
 * **Waiting:**<br>
 * **Ready:**<br>
@@ -38,6 +43,9 @@ Columns are the different steps that a task must pass to be closed. They are 7 d
 * **Comments:**<br>
 * **Pre-Production:**<br>
 * **Finished:**<br>
+
+Keep in mind that a task must starts her life in the **Waiting** column and end it in the **Finished** one. It also must 
+cross all the column and can not come back in one of the previous column it has already crossed. The kanboard is a oneway road, from left to right.
 ***
 
 We also have simple rules to describe the Life Cycle of Tasks in the section below.
