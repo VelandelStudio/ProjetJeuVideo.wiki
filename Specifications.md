@@ -1,11 +1,11 @@
 ## Content
 1. [General](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Specifications#general-content)
-2. [_Talk, Vote, Sprint !_](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Specifications#talk-vote-sprint-)
+2. [_Talk, Vote, Sprint!_](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Specifications#talk-vote-sprint-)
 3. [Planning Poker](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Specifications#planning-poker)
 4. [Current Specifications link]()
 
 ## General
-In order to develop the project as well as possible, we should always follow the specifications which evolve during the weekly meetings. The Specifications evolutions must follow some rules : 
+In order to develop the project as well as possible, we should always follow the specifications which evolve during the weekly meetings. The Specifications evolutions must follow some rules: 
 
 * The Specifications must be updated each week or, at least, after each sprint. 
 * The Specifications are decided by the entire team and tasks are planned with a Planning Poker (revisited).
@@ -13,7 +13,7 @@ In order to develop the project as well as possible, we should always follow the
 * Once tasks are fixed, the KanBoard must be updated with the new tasks.
 * After the sprint, we can reverse some features in the next sprint and if the reverse is accepted during the Planning Poker.
 
-## _Talk, Vote, Sprint !_
+## _Talk, Vote, Sprint!_
 The project is designed around the three words "_Talk_", "_Vote_" and "_Sprint!_".
 * _Talk_ : Every developer must expose ideas of new features or enhancements.
 * _Vote_ : Every developer must vote for the new features we are going to develop.
