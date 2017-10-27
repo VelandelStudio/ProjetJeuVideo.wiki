@@ -4,11 +4,12 @@
 3. [Work in team with KB](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Kanboard/#work-in-team-with-kb)
 4. [KanBoard Link](https://velandelstudio.com/)
 
-## General
+## 1. General
 The Velandel Staff is working with an Agile Methodology using the KanBan method, associated with [Kanboard](https://kanboard.net/), created by [F. GUILLOT](https://github.com/fguillot). The KanBan method allows us to be more reactive, agile and increases the communication inside the team. Moreover, this method allows us to know who is working on what and follow the evolution of every new feature.
 
 Our team contains few people so we tried to adapt the KanBan method to fit with our constraints. 
-## Basic rules and Life Cycle of Tasks
+
+## 2. Basic rules and Life Cycle of Tasks
 It is important to use the Kanboard effectively and we have fixed some rules to make its utilisation easier.
 
 **The most important is: _"For everything you are working on, you must have a task associated to it."_**
@@ -16,9 +17,9 @@ It is important to use the Kanboard effectively and we have fixed some rules to 
 This rule is very important because it allows us to know what everybody is doing and what has already be done in the project. But first of all, you have to understand how a Kanboard works.
 ![KB General](https://img4.hostingpics.net/pics/68961134KB.png)
 
-### Tasks ///TODO
+### 2.1 Tasks ///TODO
 
-### Swimlanes
+### 2.2 Swimlanes
 Swimlanes are different sections (lines) for the project. When you create a new task, you have to choose is which swimlane you want to put it. They are 4 differents swimlanes with associated tasks in our project.
 
 * **Emergency Swimlane:**<br>
@@ -32,7 +33,7 @@ This swimlane is reserved to our graphic designers. It contains all tasks direct
 
 When you create a task, please, be sure to put it in the correct swimlane. This is very important because some tasks will not be threated (a dev' may never take a look at the **Modelisation Swimlane** for example).
 
-### Columns
+### 2.3 Columns
 Columns are the different steps that a task must pass to be closed. In accordance with the KanBan method rules. Some columns have limited slots to keep control on what we are doind. You should never add a task to a column that has already reached her maximum threshold.
 They are 7 differents swimlanes with associated tasks in our project.
 
@@ -54,11 +55,12 @@ A good practice is also to wait for the Weekly Metting before closing a task. In
 
 Keep in mind that a task must starts her life in the **Waiting** column and end it in the **Finished** one. It also must 
 cross all the column and can not come back in one of the previous column it has already crossed. The kanboard is a oneway road, from left to right.
+
 ***
 
 We also have simple rules to describe the Life Cycle of Tasks in the section below.
 
-### Step 1: Create a task. 
+### 2.4 Step 1: Create a task. 
 Keep in mind something when you create a task: Is it really useful ? 
 Our objective is too have as many tasks as possible but theses tasks must have a real interest inside the project.
 Then, think about the scope of your task: Is it too large ? Is it too small ? We usually try to create tasks that are achievable in 1hour to 20 hours. 
@@ -68,7 +70,7 @@ Then, think about the scope of your task: Is it too large ? Is it too small ? We
 Finally, you should always keep in mind that freshly created tasks should stay in the "Waiting" column until we decide together to start them.
 For more informations, please read how to [Create tasks and sub-tasks - **Warning: Broken Link: Work in progress**]()  page.
 
-### Step 2: Moving a task from colum to column. 
+### 2.5 Step 2: Moving a task from colum to column. 
 The life cycle of a task is really easy. Once created, it passes through every columns, from the "Waiting" one to the "Finished" one. Every time you switch a task from a column to the next one, you notice the entire team that your reached the objective of the column it was place in. These objectives can be decribes as following: 
 * **_Waiting_ --> _Ready_:** <br>
 The team decided that this task is useful and ready to be developped. It has enough elements in the description to be be completed with no issues.
@@ -88,13 +90,13 @@ For more informations on the utilisation of the KanBoard, please, follow the fol
 * [Link tasks and Important tasks]() - **Warning: Broken Link: Work in progress** 
 * [Comment your tasks]() - **Warning: Broken Link: Work in progress** 
 
-## Work in team with KB
+## 3. Work in team with KB
 The Kanboard was designed to work in team. But you have to keep in mind some elements to work effectively with your co-workers. 
 
-1. **Be Explicit:** When you create or work on a task, please, add more details as you can. If someone else is going to work on this task he must have all elements he need to be efficient.
+* **Be Explicit:** When you create or work on a task, please, add more details as you can. If someone else is going to work on this task he must have all elements he need to be efficient.
 
-2. **Work Together:** If you see that a co-worker is working on something you worked on, ask if he needs help. Try to be aware of everything other people are working on by taking a look on every tasks and every comments.
+* **Work Together:** If you see that a co-worker is working on something you worked on, ask if he needs help. Try to be aware of everything other people are working on by taking a look on every tasks and every comments.
 
-3. **Think to other:** When you are working on a task, you are taking a slot in a column. Be sure that you are in a the good column and do not begin many tasks at the same time. In this way, the board won't be blocked and everybody will have enough space to work in every columns.
+* **Think to other:** When you are working on a task, you are taking a slot in a column. Be sure that you are in a the good column and do not begin many tasks at the same time. In this way, the board won't be blocked and everybody will have enough space to work in every columns.
 
-4. **Make it Live !:** If Unity and Git are like Heart and Brain of this project, we can say that the Kanboard is its lungs. We can not make this project live if the Kanboard is dead. Make it live, create tasks, make them move and communicate with comments and chat to make sure we are moving in the good direction.
+* **Make it Live !:** If Unity and Git are like Heart and Brain of this project, we can say that the Kanboard is its lungs. We can not make this project live if the Kanboard is dead. Make it live, create tasks, make them move and communicate with comments and chat to make sure we are moving in the good direction.
