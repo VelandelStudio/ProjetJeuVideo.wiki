@@ -18,7 +18,7 @@ This rule is very important because it allows us to know what everybody is doing
 ![KB General](https://img4.hostingpics.net/pics/68961134KB.png)
 
 ### 2.1 Tasks ///TODO
-
+![task](https://img4.hostingpics.net/pics/581279task.png)
 ### 2.2 Swimlanes
 Swimlanes are different sections (lines) for the project. When you create a new task, you have to choose is which swimlane you want to put it. They are 4 differents swimlanes with associated tasks in our project.
 
