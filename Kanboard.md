@@ -1,7 +1,7 @@
 ## Content
-1. [General](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Kanboard/#general)
-2. [Basic rules of KB](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Kanboard/#basic-rules-of-kb)
-3. [Work in team with KB](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Kanboard/#work-in-team-with-kb)
+1. [General](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Kanboard/#1-general)
+2. [Basic rules and Life Cycle of Tasks](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Kanboard#2-basic-rules-and-life-cycle-of-tasks)
+3. [Work in team with KB](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Kanboard#3-work-in-team-with-kb)
 4. [KanBoard Link](https://velandelstudio.com/)
 
 ## 1. General
