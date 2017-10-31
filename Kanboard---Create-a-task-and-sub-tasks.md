@@ -21,11 +21,11 @@ If you are able to answer to these questions, congratulations, you are now ready
 First of all, you have to choose the Swimlane associated to the task. Then, remember that you should always create tasks in the **_Waiting_** column.
 To create your task click on the "+" button as you can see on the next picture. 
 
-[IMG_+WAITING_KB]()
+![WAITING_KB](https://img4.hostingpics.net/pics/545048WaitingPlus.png)
 
 Then a new window will pop-up. You just have to fill the blanks with correct informations. These fields are divided in three types.
 
-[IMG_POPUP_TASK_CREATION_KB]()
+![IMG_POPUP_TASK_CREATION_KB](https://img4.hostingpics.net/pics/938089TaskCreation.png)
 
 **Mandatory Fields during the creation:** 
 * Title: The title of your task, which will be displayed on the board.
@@ -43,7 +43,6 @@ Then a new window will pop-up. You just have to fill the blanks with correct inf
 
 **Fields we are not using:** 
 * Tags: The list of tags associated to tasks. Usually, we do not fill this field.
-* Create another task: Check this box if you want to create a similar task (some fields will be pre-filled).
 * Color: Do not modify the value of this field.
 * Reference: External ID for the task, for example it can be ticket number that come from another system. We do not use this field.
 * Due Date: Overdue tasks will have a red due date and upcoming due dates will be black on the board. Several date format are accepted in addition to the date picker. We do not use this field.
