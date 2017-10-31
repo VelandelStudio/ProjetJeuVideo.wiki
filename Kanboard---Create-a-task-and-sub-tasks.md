@@ -1,3 +1,4 @@
+# Work in progress
 ## Content
 1. [Elaborate a Task](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Kanboard---Create-a-task-and-sub-tasks#1-elaborate-a-task)
 2. [Create a new Task]()
@@ -14,7 +15,7 @@ In order to be sure that your task is appropriate, you should follow that list o
 * If it is a big task, should I seperate it into smaller ones ? 
 * Do I have an idea of how much time we should work on this time ?
 
-If you are able to answer to these questions, congratulations, you are new ready to create your task :+1: 
+If you are able to answer to these questions, congratulations, you are now ready to create your task !
 
 ## 2. Create a new Task
 ///TODO
