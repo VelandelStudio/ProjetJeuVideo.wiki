@@ -153,6 +153,7 @@ Then, think about the scope of your task: Is it too large ? Is it too small ? We
 * If your task is bigger, try to split it into smaller tasks.
 
 Finally, you should always keep in mind that freshly created tasks should stay in the "Waiting" column until we decide together to start them.
+
 For more informations, please read how to [Create tasks and sub-tasks](Kanboard---Create-a-task-and-sub-tasks)  page.
 
 ### 2.5 Step 2: Moving a task from colum to column. 
