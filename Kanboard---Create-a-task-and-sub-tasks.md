@@ -31,7 +31,6 @@ Then a new window will pop-up. You just have to fill the blanks with correct inf
 * Title: The title of your task, which will be displayed on the board.
 * Description: Description that use the Markdown format.
 * Category: Only one category can be assigned to a task. That will also set the color of the task.
-* Column: The column where the task will be created, your task will be positioned at the bottom.
 * Priority: Task priority, default values are P0 to P3.
 * Complexity: Used in agile project management (Scrum), the complexity or story points is a number that tells the team how hard the story is.
 * Original Estimate: Estimation in hours to complete the task.
