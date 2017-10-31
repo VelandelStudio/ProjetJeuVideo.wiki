@@ -153,7 +153,7 @@ Then, think about the scope of your task: Is it too large ? Is it too small ? We
 * If your task is bigger, try to split it into smaller tasks.
 
 Finally, you should always keep in mind that freshly created tasks should stay in the "Waiting" column until we decide together to start them.
-For more informations, please read how to [Create tasks and sub-tasks - **Warning: Broken Link: Work in progress**]()  page.
+For more informations, please read how to [Create tasks and sub-tasks](Kanboard---Create-a-task-and-sub-tasks)  page.
 
 ### 2.5 Step 2: Moving a task from colum to column. 
 The life cycle of a task is really easy. Once created, it passes through every columns, from the "Waiting" one to the "Finished" one. Every time you switch a task from a column to the next one, you notice the entire team that your reached the objective of the column it was place in. These objectives can be decribes as following: 
