@@ -17,8 +17,93 @@ It is important to use the Kanboard effectively and we have fixed some rules to 
 This rule is very important because it allows us to know what everybody is doing and what has already be done in the project. But first of all, you have to understand how a Kanboard works.
 ![KB General](https://img4.hostingpics.net/pics/68961134KB.png)
 
-### 2.1 Tasks ///TODO
+### 2.1 Tasks
+
 ![task](https://img4.hostingpics.net/pics/581279task.png)
+
+As you can see on the previous picture, a task is an element of the Kanboard that contains all information you need to develop a new feature or enhance an existing one in the game. Keep in mind that one task always take one slot in the column on the kanboard, and columns has a limited slot value. Also, you have to understand that once a task is created it must be done. You should always think twice before creating a new one. 
+
+New let's take a look at the elements that a task contains.
+
+<table style="width:100%">
+  <tr>
+    <th>Element</th>
+    <th>Description</th> 
+  </tr>
+<tr align="center" valign="middle"><td>
+
+![IDTask](https://img4.hostingpics.net/pics/518302TaskID.png)
+
+</td><td> This is the Task ID. Every ID are unique so you can not have two tasks with the same ID. This element is used by the Database.</td> </tr>
+
+<tr align="center" valign="middle"><td>
+
+![Assignee](https://img4.hostingpics.net/pics/986464Assignee.png)
+
+</td><td>On the right of the Task ID, you will find the name of the assigned developer. This person is currently working on this task.</td></tr>
+
+<tr align="center" valign="middle"><td>
+
+![Category](https://img4.hostingpics.net/pics/911291Categorie.png) 
+
+</td><td>This is the Category of the task. It is useful to understand the general scope of the future. Also, you can use that to find or sort tasks which belongs to the same category. Please note that the category automatically attributes a color to the task.</td></tr>
+
+<tr align="center" valign="middle"><td>
+
+![ImportantTask](https://img4.hostingpics.net/pics/868083ImportantTask.png)
+
+</td><td>This flag shows that this task is very important for the project. It represents an hard goal to reach.</td></tr>
+
+<tr align="center" valign="middle"><td>
+
+![Complexity](https://img4.hostingpics.net/pics/194928Complexity.png)
+
+</td><td>This is the complexity level of the task. The complexity level should be set between 0 for easy tasks to 5 for really hard tasks.</td></tr>
+
+<tr align="center" valign="middle"><td>
+
+![ElapsedTime](https://img4.hostingpics.net/pics/784611TimeElapsed.png)
+
+</td><td>This represent the developement time (left) versus the estimated time (right). The estimated time is given by the developer who creates the task in order to have an idea of how many time we should pass on this task. The developement time is the real time that all developers have passed on the task.</td></tr>
+
+<tr align="center" valign="middle"><td>
+
+![Links](https://img4.hostingpics.net/pics/564714Links.png)
+
+</td><td>This symbols represents the number of linked tasks to this one. If you put the mouse over that, you will see which tasks are linked to this one with the kind of link.</td></tr>
+
+<tr align="center" valign="middle"><td>
+
+![SubTask](https://img4.hostingpics.net/pics/815482SubTasks.png)
+
+</td><td>This is the Sub-tasks progressions. A task can be detailled in many sub-tasks. When all the sub-tasks of a task are finished, the value of the progression is set to 100%. Please note that if you put the moue cursor on this symbol,
+you will see all the sub-tasks associated to the task.</td></tr>
+
+<tr align="center" valign="middle"><td>
+
+![Comments](https://img4.hostingpics.net/pics/972103CommentsPeople.png)
+
+</td><td>Here you can see the number of comments attached to this task. Comments can be informations, questions, or simply a discussion between developpers regarding to this task. </td></tr>
+
+<tr align="center" valign="middle"><td>
+
+![Description](https://img4.hostingpics.net/pics/491988Comments.png)
+
+</td><td>This element can be overed by the mouse to display on the screen the detailled description of the task.</td></tr>
+
+<tr align="center" valign="middle"><td>
+
+![TimeLine](https://img4.hostingpics.net/pics/980255TimeLine.png)
+
+</td><td>This can be called the TimeLine of the task. On the left, you can see the time elapsed since the creation of the task. On the right, you have the time that has passed since the last movement of the task (from a column to another). If you substract the two values you will obtain the elpased time between the creation of the task and its current position in the board.</td></tr>
+
+<tr align="center" valign="middle"><td>
+
+![Priority](https://img4.hostingpics.net/pics/648476Prio.png)
+
+</td><td>This is the priority of the task. The priority can be set from P0 (low priority) to P3(high priority). We usually set priority to 0 except if we encounter a bug or if a task is prioritized by the specifications of the sprint. </td></tr>
+</table>
+
 ### 2.2 Swimlanes
 Swimlanes are different sections (lines) for the project. When you create a new task, you have to choose is which swimlane you want to put it. They are 4 differents swimlanes with associated tasks in our project.
 
