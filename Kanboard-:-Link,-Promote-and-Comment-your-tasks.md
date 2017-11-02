@@ -11,7 +11,22 @@
 This section contains advanced elements of the Kanboard. These elements are very specific and we do not use them every time. However, they are very useful to understand the different goals of a task or give critical informations to the people who are working on it.
 
 ## 2. Link Tasks
-///TODO
+Tasks can be linked to each other. In other terms, you can say that some tasks can not be realised yet because they depend on other tasks that have also not been realised yet. It is some time important to specify which tasks is linked to which one in order to prevent someone that could start the task without having all elements to finish it properly. 
+
+Most of the time, links take the form of "active - passive". 
+Let's take an example: 
+> Task A is Blocking Task B (Active Blocking link)<br>
+> Task B is Blocked by A (Passive Blocking link)
+
+**Please note that, in this section, all descriptions will be provided from the Active point of view.**
+There are several types of links:
+* _**Blocks / Is blocked by**_: This link is usually used to tell that a task is blocking another one. The linked task can not be started while the other one has not been finished yet.
+* _**Duplicates / Is duplicated by**_: This links is used to tell that a task is a copy from another one. We usually us this link on recursive tasks such as tasks associated to Weekly Meetings or Specification redaction.
+* _**Is a parent of / Is a child of**_: This link is similar to the _**Blocks / Is blocked by**_. The only difference is that the Parent task is not blocked by the development of Children and can be started at any time.
+* _**Fixes / Is fixed by**_: This link is used for Bug fixes so far. As you could read before, we can not go back on the board so if a task is finished and if we need to fix some elements in it, we just create a new task with this link between both.
+* _**Relates to**_: This is the only link that has no "active - passive" form. We use this one to tell that two tasks are related to each other but we do not have a link among the other one that describes that kind of link.
+
+There is also a last link which is _**targets milestone/is a milestone of**_, but we are going to talk about this one in the next section.
 
 ## 3. Promote Tasks
 ///TODO
