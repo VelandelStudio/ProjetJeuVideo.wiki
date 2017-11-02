@@ -52,12 +52,14 @@ Once your task is created, you can add sub-tasks to it. Sub-tasks allows you to 
 
 To add a sub-task to your task, _**Click on the task**_ and select on the left panel _**Add a Sub-Task**_.
 Once you are done, a window will apear:
+
 ![SubTask](https://img4.hostingpics.net/pics/404521SubTask.png)
 
 You just have to Fill the blank with a _**Title**_ and the estimated time to realise the sub-task. 
 If you know who is going to work on this, you can assign it to someone. You can also check the box **_Create another sub-task_** to easily create many sub-tasks.
 
 Once you created all your sub-tasks, they will appear in the task panel with a checkbox associated. 
+
 ![WIP-SubTasks](https://img4.hostingpics.net/pics/133126SubTaskWork.png)
 
 If you click on an empty checkbox, the checkbox becomes a cog icon. That means, you (or someone) is currently working on this sub-task. Once the Cog appears, a timer is launched to knwo exactly how much time you spent on this sub-task. Once you are done witht he sub-task, you must click on the cog icon to stop the time and chack the checkbox. That means you have finished the sub-task. 
