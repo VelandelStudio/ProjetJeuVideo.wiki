@@ -176,7 +176,7 @@ Your task is over and you made a pull request on Git with this task inside. Do n
 For more informations on the utilisation of the KanBoard, please, follow the following links :+1: 
 * [Tasks evolution over time]() - **Warning: Broken Link: Work in progress**  
 * [Link tasks and Important tasks]() - **Warning: Broken Link: Work in progress** 
-* [Comment your tasks]() - **Warning: Broken Link: Work in progress** 
+* [Comment your tasks](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Kanboard---Comments)
 
 ## 3. Work in team with KB
 The Kanboard was designed to work in team. But you have to keep in mind some elements to work effectively with your co-workers. 
