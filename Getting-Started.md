@@ -48,3 +48,5 @@ Congratulations, you now have a KanBoard account ! Brace yourself, You are only 
 As you should probably know, Git is an amazing versioning tool that works pretty well with codes. But, you should also know that, in Unity, we work with elements such as GameObjects, Prefabs, and many stuffs write in binaries. The problem is that it is litteraly impossible to compare version of binaries elements and commit these elements will generate tons of conflicts impossible te resolve. 
 
 In order to fix this issue, we need to configure Unity and Git to make them work together. The main goal is to transform all binaries informations (prefabs, scenes, whatever) in something readable by git. In that way, Git will be able to compare versions of our GameObjects. And there is tool for that called YAML which is able to transform every GameObjects in a complete String format file.
+
+///TODO
