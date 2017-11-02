@@ -47,6 +47,27 @@ Then a new window will pop-up. You just have to fill the blanks with correct inf
 * Due Date: Overdue tasks will have a red due date and upcoming due dates will be black on the board. Several date format are accepted in addition to the date picker. We do not use this field.
 
 ## 3. Create Sub-tasks
-///TODO
+
+Once your task is created, you can add sub-tasks to it. Sub-tasks allows you to cut a task in différent steps. This is usefull to tell to the other members what you are working on at the moment. Sub-tasks can also be assigned to differents developers so, for a main task, you can have several people working on it at the same time for a maximal efficiency. 
+
+To add a sub-task to your task, _**Click on the task**_ and select on the left panel _**Add a Sub-Task**_.
+Once you are done, a window will apear:
+![SubTask](https://img4.hostingpics.net/pics/404521SubTask.png)
+
+You just have to Fill the blank with a _**Title**_ and the estimated time to realise the sub-task. 
+If you know who is going to work on this, you can assign it to someone. You can also check the box **_Create another sub-task_** to easily create many sub-tasks.
+
+Once you created all your sub-tasks, they will appear in the task panel with a checkbox associated. 
+![WIP-SubTasks](https://img4.hostingpics.net/pics/133126SubTaskWork.png)
+
+If you click on an empty checkbox, the checkbox becomes a cog icon. That means, you (or someone) is currently working on this sub-task. Once the Cog appears, a timer is launched to knwo exactly how much time you spent on this sub-task. Once you are done witht he sub-task, you must click on the cog icon to stop the time and chack the checkbox. That means you have finished the sub-task. 
+
+Please note three important points:
+
+* You can not start a sub-task if someone else is assigned to it.
+* If a sub-task is not assigned, and if you start it, it will be automatically assigned to you. 
+* You can stop the timer at any time by clicking on the _**Stop the timer**_ button.
+
+***
 
 [Return to Kanboard page](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Kanboard)
