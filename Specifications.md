@@ -2,7 +2,7 @@
 1. [General](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Specifications#1-general)
 2. [_Talk, Vote, Sprint!_](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Specifications#2-talk-vote-sprint)
 3. [Planning Poker](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Specifications#3-planning-poker)
-4. [Current Specifications link]()
+4. [Current Specifications link](https://github.com/VelandelStudio/EnvironementPJV/blob/master/Specifications.pdf)
 
 ## 1. General
 In order to develop the project as well as possible, we should always follow the specifications which evolve during the weekly meetings. The Specifications evolutions must follow some rules: 
