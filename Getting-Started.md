@@ -20,5 +20,26 @@ In case of demotivation, Break Glass<br>
 Well, let's start your tour in our wonderfull Velandel World ! :clap:
 
 ## 2. Unity & Visual Studio
+///TODO
+
 ## 3. KanBoard Account
+You are now ready to work on Unity and make your first codes and GameObjects. Congratulations ! 
+Now, you need to create your KanBoard account. If you do not know what is KanBoard, do not worry. Everything will be explained later in the wiki. 
+Open the following link in a new Tab: https://velandelstudio.com/ 
+This is the link of our organization, and you will find everything you need to develop in great conditions.
+
+![SignUp KB](https://raw.githubusercontent.com/VelandelStudio/EnvironementPJV/master/WikiImages/SignUpKB.png)
+
+You just have to click on the _**Sign Up**_ button to open a new window and fill the blank with correct informations as shown in the example below. Please, be sure to **_Activate the mail notifications_**!
+
+![SignUp KB Form](https://raw.githubusercontent.com/VelandelStudio/EnvironementPJV/master/WikiImages/SignUpKBForm.png)
+
+Once it is done, KanBoard will send you a mail at the adress you provided. This process can take several minutes so, please take a coffee. 
+
+![Mail Validation](https://raw.githubusercontent.com/VelandelStudio/EnvironementPJV/master/WikiImages/ValidateAccount.png)
+
+When you receive the mail (check your spamms !), you just have to click on the link to activate your account and then, you can connect on the Kanboard. 
+
+Once connected, you will see that there is no project. Do not panic! You just have to wait an admin to confirm your account and add you to project. This seems to be a heavy process but it is necessary to ensure the security of the project.
+
 ## 4. Git Configuration
