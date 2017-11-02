@@ -1,4 +1,4 @@
-## **Home**
+## **General**
 
 * [General Content - TODO](https://github.com/VelandelStudio/ProjetJeuVideo/wiki)
 * [Getting Started - Work In Progress](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Getting-Started)
