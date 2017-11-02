@@ -156,7 +156,7 @@ Then, think about the scope of your task: Is it too large ? Is it too small ? We
 
 Finally, you should always keep in mind that freshly created tasks should stay in the "Waiting" column until we decide together to start them.
 
-For more informations, please read how to [Create tasks and sub-tasks](Kanboard---Create-a-task-and-sub-tasks)  page.
+For more informations, please read how to [Create tasks and sub-tasks](Kanboard-:-Create-a-task-and-sub-tasks)  page.
 
 ### 2.5 Step 2: Moving a task from colum to column. 
 The life cycle of a task is really easy. Once created, it passes through every columns, from the "Waiting" one to the "Finished" one. Every time you switch a task from a column to the next one, you notice the entire team that your reached the objective of the column it was place in. These objectives can be decribes as following: 
@@ -175,7 +175,7 @@ Your task is over and you made a pull request on Git with this task inside. Do n
 
 For more informations on the utilisation of the KanBoard, please, follow the following links :+1: 
 * [Tasks evolution over time]() - **Warning: Broken Link: Work in progress**  
-* [Link, Promote and Comment your tasks](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Kanboard---Link,-Promote-and-Comment-your-tasks)
+* [Link, Promote and Comment your tasks](Kanboard-:-Link,-Promote-and-Comment-your-tasks)
 
 ## 3. Work in team with KB
 The Kanboard was designed to work in team. But you have to keep in mind some elements to work effectively with your co-workers. 
