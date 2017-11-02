@@ -15,7 +15,7 @@ It is important to use the Kanboard effectively and we have fixed some rules to 
 **The most important is: _"For everything you are working on, you must have a task associated to it."_**
 
 This rule is very important because it allows us to know what everybody is doing and what has already be done in the project. But first of all, you have to understand how a Kanboard works.
-![KB General](https://img4.hostingpics.net/pics/68961134KB.png)
+![KB General](https://github.com/VelandelStudio/EnvironementPJV/blob/master/WikiImages/KB.png)
 
 ### 2.1 Tasks
 
