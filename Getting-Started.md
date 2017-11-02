@@ -30,7 +30,7 @@ This is the link of our organization, and you will find everything you need to d
 
 ![SignUp KB](https://raw.githubusercontent.com/VelandelStudio/EnvironementPJV/master/WikiImages/SignUpKB.png)
 
-You just have to click on the _**Sign Up**_ button to open a new window and fill the blank with correct informations as shown in the example below. Please, be sure to **_Activate the mail notifications_**!
+You just have to click on the _**Sign Up**_ button to open a new window and fill the blank with correct informations as shown in the example below. Please, be sure to **_Enable email notifications_**!
 
 ![SignUp KB Form](https://raw.githubusercontent.com/VelandelStudio/EnvironementPJV/master/WikiImages/SignUpKBForm.png)
 
@@ -42,4 +42,9 @@ When you receive the mail (check your spamms !), you just have to click on the l
 
 Once connected, you will see that there is no project. Do not panic! You just have to wait an admin to confirm your account and add you to project. This seems to be a heavy process but it is necessary to ensure the security of the project.
 
-## 4. Git Configuration
+Congratulations, you now have a KanBoard account ! Brace yourself, You are only at one step to go.
+
+## 4. Git and Unity Configuration
+As you should probably know, Git is an amazing versioning tool that works pretty well with codes. But, you should also know that, in Unity, we work with elements such as GameObjects, Prefabs, and many stuffs write in binaries. The problem is that it is litteraly impossible to compare version of binaries elements and commit these elements will generate tons of conflicts impossible te resolve. 
+
+In order to fix this issue, we need to configure Unity and Git to make them work together. The main goal is to transform all binaries informations (prefabs, scenes, whatever) in something readable by git. In that way, Git will be able to compare versions of our GameObjects. And there is tool for that called YAML which is able to transform every GameObjects in a complete String format file.
