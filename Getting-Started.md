@@ -20,7 +20,11 @@ In case of demotivation, Break Glass<br>
 Well, let's start your tour in our wonderfull Velandel World ! :clap:
 
 ## 2. Unity & Visual Studio
-///TODO
+///TODO Simulation Installation Unity + Visual Studio 2017.
+
+/// TODO Configuration Visual Studio As an External Tool 
+
+![Preferences](https://raw.githubusercontent.com/VelandelStudio/EnvironementPJV/master/WikiImages/PreferencesUnity.png)
 
 ## 3. KanBoard Account
 You are now ready to work on Unity and make your first codes and GameObjects. Congratulations ! 
