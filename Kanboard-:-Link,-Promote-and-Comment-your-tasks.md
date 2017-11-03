@@ -1,4 +1,4 @@
-# Work In Progress
+# Review in Progress
 
 ## Content
 1. [General](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Kanboard-:-Link%2C-Promote-and-Comment-your-tasks/#1-general)
@@ -34,7 +34,8 @@ This is the only link that has no "active - passive" form. We use this one to te
 There is also a last link which is _**targets milestone/is a milestone of**_, but we are going to talk about this one in the next section.
 
 ## 3. Promote Tasks
-///TODO
+Promoting a task is once of the most advanced element of the Kanboard. It is something that we are doing with special tasks. When a task is promoted it means that it is a very important goal for the project and every body should work on it. 
+This concept aims to 
 
 ## 4. Comment Tasks
 This last section is probably the easiest one but also very important. Kanboard has an integrated system of comments on every tasks. You can leave comments on a task to send a message or to tell/add something importzant to your teamates. It is one of the basic good practice in KanBoard utilisation. 
