@@ -39,9 +39,11 @@ There is also a last link which is _**targets milestone/is a milestone of**_, bu
 ## 4. Comment Tasks
 This last section is probably the easiest one but also very important. Kanboard has an integrated system of comments on every tasks. You can leave comments on a task to send a message or to tell/add something importzant to your teamates. It is one of the basic good practice in KanBoard utilisation. 
 
-If you want to leave a comment on a task, just click on the task and select the _**Add a comment**_ button.
+If you want to leave a comment on a task, just click on the arrow next to the TaskID and select the _**Add a comment**_ button.
 
 ![AddComments](https://raw.githubusercontent.com/VelandelStudio/EnvironementPJV/master/WikiImages/AddComments.png)
+
+Please note that comments can be read if you click on the Task. Also, every time that you comment a task, a mail will be send to the team. This is usefull to know what is happening but use it with caution and try to not spamm your mates.
 
 ***
 
