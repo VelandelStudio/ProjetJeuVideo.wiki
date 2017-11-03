@@ -33,10 +33,9 @@ This is the only link that has no "active - passive" form. We use this one to te
 
 There is also a last link which is _**targets milestone/is a milestone of**_, but we are going to talk about this one in the next section.
 
-
 To link a task to another one, just click on the arrow next to the TaskID and select the _**Add internal link**_ button.
-![Add Internal Link](https://github.com/VelandelStudio/EnvironementPJV/blob/master/WikiImages/AddInternalLink.png?raw=true)
 
+![Add Internal Link](https://github.com/VelandelStudio/EnvironementPJV/blob/master/WikiImages/AddInternalLink.png?raw=true)
 
 ## 3. Promote Tasks
 Promoting a task is once of the most advanced element of the Kanboard. It is something that we are doing with special tasks. When a task is promoted it means that it is a very important goal for the project and everybody should work on it. 
