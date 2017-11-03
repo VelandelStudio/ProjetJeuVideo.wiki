@@ -1,8 +1,8 @@
 ## Content
-1. [General](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Getting-Started/_edit#1-general)
-2. [Unity & Visual Studio]()
-3. [KanBoard Account]()
-4. [Git Configuration]()
+1. [General](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Getting-Started#1-general)
+2. [Unity & Visual Studio](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Getting-Started#2-unity--visual-studio)
+3. [KanBoard Account](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Getting-Started#3-kanboard-account)
+4. [Git Configuration](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Getting-Started#4-git-and-unity-configuration)
 
 ## 1. General
 
