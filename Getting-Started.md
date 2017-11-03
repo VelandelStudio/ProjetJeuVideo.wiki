@@ -53,4 +53,14 @@ As you should probably know, Git is an amazing versioning tool that works pretty
 
 In order to fix this issue, we need to configure Unity and Git to make them work together. The main goal is to transform all binaries informations (prefabs, scenes, whatever) in something readable by git. In that way, Git will be able to compare versions of our GameObjects. And there is tool for that called YAML which is able to transform every GameObjects in a complete String format file.
 
-///TODO
+* Step 1 : Open the Editor Settings by Clicking on **_Edit > Project Settings > Editor_** 
+
+![Open Editor Settings](https://raw.githubusercontent.com/VelandelStudio/EnvironementPJV/master/WikiImages/EditorSettingsUnity.png)
+
+* Step 2 : In the Editor Settings window, set the **_Version Control Mode = Hidden Meta Files_** and **_Asset Serialization Mode = Force Text_**
+
+![Editor Settings Config](https://raw.githubusercontent.com/VelandelStudio/EnvironementPJV/master/WikiImages/EditorSettingsOptionsUnity.png)
+
+* Step 3 : **_Close Unity_**
+
+/// TODO Step 4 : GitConfig
