@@ -23,10 +23,20 @@ For more information about Git-Flow in general, you can go the following website
 
 ## 2. Develop Branch
 
+![Develop](https://img4.hostingpics.net/pics/638172GitFlow0.png)
+
 ## 3. Features Branch
+
+![New features](https://img4.hostingpics.net/pics/679141GitFlow1.png)
 
 ## 4. Release Branch
 
+![Release](https://img4.hostingpics.net/pics/653258GitFlow2.png)
+
 ## 5. Master Branch
 
+![Master](https://img4.hostingpics.net/pics/515534GitFlow3.png)
+
 ## 6. Hot-Fix Branch
+
+![Hot-Fix](https://img4.hostingpics.net/pics/984036GitFlow4.png)
