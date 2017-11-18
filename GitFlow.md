@@ -1,6 +1,6 @@
 ## Content
 1. [General](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/GitFlow#1-general)
-2. [Develop Branch](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/GitFlow#2-Develop-Branch)
+2. [Develop Branch](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/GitFlow#2-develop-branch)
 3. [Features Branch](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/GitFlow#3-Features-Branch)
 4. [Release Branch](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/GitFlow#4-Release-Branch)
 5. [Master Branch](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/GitFlow#5-Master-Branch)
