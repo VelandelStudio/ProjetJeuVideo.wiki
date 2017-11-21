@@ -95,4 +95,4 @@ Edit it with a text editor (notepad++ recommanded) and at, next to the elements 
 **Please note that the "C:\\Program Files\\Unity\\Editor\\Data\\Tools\\UnityYAMLMerge.exe" can be different on your computer. Make sure to locate where Unity is installed and check the path to the UnityYAMLMerge.exe**
 **Also, ensure tu put double antislash (\\) and not simple antislash or slash (\ or /) in the path.**
 
-Step 5 : Have fun on your fresh dev' environment !
+* Step 5 : Have fun on your fresh dev' environment !
