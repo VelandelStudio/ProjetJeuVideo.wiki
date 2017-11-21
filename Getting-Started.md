@@ -34,7 +34,7 @@ First at all, you have to download and install Unity and Visual Studio.
 
 ![Preferences](https://raw.githubusercontent.com/VelandelStudio/EnvironementPJV/master/WikiImages/PreferencesUnity.png)
 
-*Step 3 : A new window appears. Select the **_External Tools_** section and click on the **_External Script Editor Menu_**. Now you just have to select the Visual Studio option in the list. Also, take a look at the **_Editor Attaching_** : The box must be checked on.
+* Step 3 : A new window appears. Select the **_External Tools_** section and click on the **_External Script Editor Menu_**. Now you just have to select the Visual Studio option in the list. Also, take a look at the **_Editor Attaching_** : The box must be checked on.
 
 ![UnityExternalTool](https://raw.githubusercontent.com/VelandelStudio/EnvironementPJV/master/WikiImages/UnityExternalTool.png)
 
@@ -76,4 +76,5 @@ In order to fix this issue, we need to configure Unity and Git to make them work
 
 * Step 3 : **_Close Unity_**
 
-/// TODO Step 4 : GitConfig
+* Step 4 : Last step to go ! You now need to configure Git to ask him to also check these file when merges occur. 
+TO DO : Path to GitConfig + Config inside a code block
