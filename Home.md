@@ -17,6 +17,9 @@ TODO : Find PJV Picture
 * NAVARRO Jonathan a.k.a. [Myrilandel](https://github.com/Myrilandel)
 * STATHOPULOS Julien a.k.a. [Veltouille](https://github.com/Veltouille)
 
+**Velandel Staff - 3D Modelers team :**
+* MERLIER Caroline a.k.a [SheeroChana](https://sketchfab.com/sheerochana)
+
 We all come from France and we develop this project on our free time. We are also developpers in our professional environment. 
 We love video games and we also really like this experiment. This is why we try to develop this project as much as possible. 
 If you are a motivated and passionate developper or 3D modeler, feel free to contact us at postmaster@velandelstudio.com
