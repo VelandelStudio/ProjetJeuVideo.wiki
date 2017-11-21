@@ -20,11 +20,21 @@ In case of demotivation, Break Glass<br>
 Well, let's start your tour in our wonderfull Velandel World ! :clap:
 
 ## 2. Unity & Visual Studio
+
+First at all, you have to download and install Unity and Visual Studio.
+
+**_Versions at the date of this post :_**<br>
+**_Unity : Unity 2017.2_**<br>
+**_Visual Studio : 2017_**<br>
+
+* Step 1 :
 ///TODO Simulation Installation Unity + Visual Studio 2017.
 
-/// TODO Configuration Visual Studio As an External Tool 
+* Step 2 : Now, you have to configure Unity to make it automatically works with Visual Studio.
 
 ![Preferences](https://raw.githubusercontent.com/VelandelStudio/EnvironementPJV/master/WikiImages/PreferencesUnity.png)
+![UnityExternalTool](https://raw.githubusercontent.com/VelandelStudio/EnvironementPJV/master/WikiImages/UnityExternalTool.png)
+
 
 ## 3. KanBoard Account
 You are now ready to work on Unity and make your first codes and GameObjects. Congratulations ! 
