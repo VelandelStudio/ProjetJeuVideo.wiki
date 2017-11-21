@@ -26,7 +26,7 @@ Well, let's start your tour in our wonderfull Velandel World ! :clap:
 First at all, you have to download and install Unity and Visual Studio.
 
 **_Versions at the date of this post :_**<br>
-**_Unity : Unity 2017.2_**<br>
+**_Unity : Unity 2017.2.0f3_**<br>
 **_Visual Studio : 2017_**<br>
 
 * Step 1 : Download the latest version of Unity by following this [link](https://store.unity.com/fr/download?ref=personal). Check the box and click on Download. Once the executable is downloaded, just launch it and follow the instructions on the screen. At a certain point, the installer will ask you what component you want to install, please ensure that you checked the correct box as shown as the following picture.
