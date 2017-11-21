@@ -30,9 +30,12 @@ First at all, you have to download and install Unity and Visual Studio.
 * Step 1 :
 ///TODO Simulation Installation Unity + Visual Studio 2017.
 
-* Step 2 : Now, you have to configure Unity to make it automatically works with Visual Studio.
+* Step 2 : Now, you have to configure Unity to make it automatically works with Visual Studio. Open the Preferences by clicking on **_Edit > Preferences** 
 
 ![Preferences](https://raw.githubusercontent.com/VelandelStudio/EnvironementPJV/master/WikiImages/PreferencesUnity.png)
+
+*Step 3 : A new window appears. Select the **_External Tools_** section and click on the **_External Script Editor Menu_**. Now you just have to select the Visual Studio option in the list. Also, take a look at the **_Editor Attaching_** : The box must be checked on.
+
 ![UnityExternalTool](https://raw.githubusercontent.com/VelandelStudio/EnvironementPJV/master/WikiImages/UnityExternalTool.png)
 
 
@@ -63,7 +66,7 @@ As you should probably know, Git is an amazing versioning tool that works pretty
 
 In order to fix this issue, we need to configure Unity and Git to make them work together. The main goal is to transform all binaries informations (prefabs, scenes, whatever) in something readable by git. In that way, Git will be able to compare versions of our GameObjects. And there is tool for that called YAML which is able to transform every GameObjects in a complete String format file.
 
-* Step 1 : Open the Editor Settings by Clicking on **_Edit > Project Settings > Editor_** 
+* Step 1 : Open the Editor Settings by clicking on **_Edit > Project Settings > Editor_** 
 
 ![Open Editor Settings](https://raw.githubusercontent.com/VelandelStudio/EnvironementPJV/master/WikiImages/EditorSettingsUnity.png)
 
