@@ -14,7 +14,7 @@ This wiki is oriented for the Velande Staff (dev and modelers) and not for users
 You will find everything you need to start your work with us such as methodologies descriptions, usefull links and architectural elements of the game itself.
 
 We recommend you to follow the different steps on the slidebar of this wiki, starting with the General section. 
-You can also read the UML and Concepts sections, but they are more abstract and should be helpfull only while you are developping. on the project.
+You can also read the UML and Concepts sections, but they are more abstract and should be helpfull only while you are developping on the project.
 
 ## Who are we ?
 **Velandel Staff - Dev' team :**
