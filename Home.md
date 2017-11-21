@@ -22,6 +22,7 @@ TODO : Find PJV Picture
 
 **External Contributor:**
 * [ROPERS Noreen](https://fr.linkedin.com/in/noreen-ropers-909786105) : Translator
+
 We all come from France and we develop this project on our free time. We are also developpers in our professional environment. 
 We love video games and we also really like this experiment. This is why we try to develop this project as much as possible. 
 If you are a motivated and passionate developper or 3D modeler, feel free to contact us at postmaster@velandelstudio.com
