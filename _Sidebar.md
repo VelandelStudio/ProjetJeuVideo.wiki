@@ -1,6 +1,6 @@
 ## **General**
 
-* [General Content - TODO](https://github.com/VelandelStudio/ProjetJeuVideo/wiki)
+* [General Content - WIP](https://github.com/VelandelStudio/ProjetJeuVideo/wiki)
 * [Getting Started - Review In Progress](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Getting-Started)
 * [Specifications - DONE](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Specifications)
 * [Kanboard - Review In Progress](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Kanboard)
