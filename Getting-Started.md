@@ -29,8 +29,11 @@ First at all, you have to download and install Unity and Visual Studio.
 **_Unity : Unity 2017.2_**<br>
 **_Visual Studio : 2017_**<br>
 
-* Step 1 :
-///TODO Simulation Installation Unity + Visual Studio 2017.
+* Step 1 : Download the latest version of Unity by following this [link](https://store.unity.com/fr/download?ref=personal). Check the box and click on Download. Once the executable is downloaded, just launch it and follow the instructions on the screen. At a certain point, the installer will ask you what component you want to install, please ensure that you checked the correct box as shown as the following picture.
+![InstallerUnity](https://raw.githubusercontent.com/VelandelStudio/EnvironementPJV/master/WikiImages/InstallerUnity.png)
+
+**_Don't forget to check the Linux/Mac Support if you are not running on windows._** 
+Also these elements are required for the projects but you can also check other components if you want.
 
 * Step 2 : Now, you have to configure Unity to make it automatically works with Visual Studio. Open the Preferences by clicking on **_Edit > Preferences** 
 
