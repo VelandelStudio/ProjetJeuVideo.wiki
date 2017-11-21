@@ -84,4 +84,15 @@ In order to fix this issue, we need to configure Unity and Git to make them work
 * Step 3 : **_Close Unity_**
 
 * Step 4 : Last step to go ! You now need to configure Git to ask him to also check these file when merges occur. 
-TO DO : Path to GitConfig + Config inside a code block
+To do that, you have to find your .gitconfig file. Most of the time the file can be located at :<br>
+`C:\Users\<Your_User_Name>\.gitconfig` <br>
+Edit it with a text editor (notepad++ recommanded) and at, next to the elements already present :<br>
+`[merge]`<br>
+    `tool = unityyamlmerge`<br>
+`[mergetool "unityyamlmerge"]`<br>
+    `trustExitCode = false`<br>
+    `cmd = "C:\\Program Files\\Unity\\Editor\\Data\\Tools\\UnityYAMLMerge.exe" merge -p "$BASE" "$REMOTE" "$LOCAL" "$MERGED"`<br>
+**Please note that the "C:\\Program Files\\Unity\\Editor\\Data\\Tools\\UnityYAMLMerge.exe" can be different on your computer. Make sure to locate where Unity is installed and check the path to the UnityYAMLMerge.exe**
+**Also, ensure tu put double antislash (\\) and not simple antislash or slash (\ or /) in the path.**
+
+Step 5 : Have fun on your fresh dev' environment !
