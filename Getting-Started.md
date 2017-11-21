@@ -35,11 +35,13 @@ First at all, you have to download and install Unity and Visual Studio.
 **_Don't forget to check the Linux/Mac Support if you are not running on windows._** 
 Also these elements are required for the projects but you can also check other components if you want.
 
-* Step 2 : Now, you have to configure Unity to make it automatically works with Visual Studio. Open the Preferences by clicking on **_Edit > Preferences** 
+* Step 2 : Unity is now instyalled. It is time to download and install Visual Studio. You can download the latest version of Visual Studio by clicking on the following [link](https://www.visualstudio.com/fr/thank-you-downloading-visual-studio/?sku=Community&rel=15). Once it is download, you just have to install the Visual Studio Community 2017 and follow the instructions on the screen.
+
+* Step 3 : Now, you have to configure Unity to make it automatically works with Visual Studio. Open the Preferences by clicking on **_Edit > Preferences** 
 
 ![Preferences](https://raw.githubusercontent.com/VelandelStudio/EnvironementPJV/master/WikiImages/PreferencesUnity.png)
 
-* Step 3 : A new window appears. Select the **_External Tools_** section and click on the **_External Script Editor Menu_**. Now you just have to select the Visual Studio option in the list. Also, take a look at the **_Editor Attaching_** : The box must be checked on.
+* Step 4 : A new window appears. Select the **_External Tools_** section and click on the **_External Script Editor Menu_**. Now you just have to select the Visual Studio option in the list. Also, take a look at the **_Editor Attaching_** : The box must be checked on.
 
 ![UnityExternalTool](https://raw.githubusercontent.com/VelandelStudio/EnvironementPJV/master/WikiImages/UnityExternalTool.png)
 
