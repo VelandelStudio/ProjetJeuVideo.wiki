@@ -25,6 +25,12 @@ For more information about Git-Flow in general, you can go the following website
 
 ## 2. Develop Branch
 
+When we created the project using the Git-Flow methodology, two branches were made, and these branches are very related to each other. I want to talk about the Develop and Master branch. We will see in more details the branch Master in the part which corresponds to it.
+
+The Develop branch is the foundation of the project and contains all the code and features of the current project. Obviously, except for those that are under development (the Features branch). It is from this branch that most of the project will develop. On the one hand, it is from it that the developers will work by pushing the Develop to a new branch Features. On the other hand, it is from this branch that will be born the new versions of the game, and lead to its release and updates.
+
+As you can see, this is an indispensable branch for the good progress of our project. We will see in the other part how the other branches are organized in relation to the Develop.
+
 ![Develop](https://raw.githubusercontent.com/VelandelStudio/EnvironementPJV/master/WikiImages/DevelopBranch.png)
 
 ## 3. Features Branch
