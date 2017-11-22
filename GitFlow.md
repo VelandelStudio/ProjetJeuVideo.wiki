@@ -41,4 +41,10 @@ For more information about Git-Flow in general, you can go the following website
 
 ## 6. Hot-Fix Branch
 
+The Hot-Fix branch is a very representative branch of our project. It shows our real investment for this project as well as our passion for the game. It represents our desire to make a game that guarantees the best gaming experience for all those who will play it.
+
+This branch is completely related to the Master branch (the playable branch). Indeed, in the measure where players realised bugs during a game, we will have to push the project on this branch to correct any bugs. These bugs can be of different kinds, whether it is a real imbalance between classes (pushing other classes to never play or even advance abnormally in the adventure), but these bugs can be functional as well. that we would not have seen in test (walls that we can cross, etc ...).
+
+Its implementation is very simple. Just push since the last version in progress, a new branch called Hot-Fix. it is on this branch that we will work to solve all the problems encountered. Once the problems are solved, it is necessary to merge the result of the corrections on two different branches. If you follow me since the beginning of the explanations, you will understand that it is necessary to merge on one hand on the branch Master (to free the players from the problems encountered in the game), but also on the branch developed (because for the continuation of the development, it is necessary to be able to continue without bearing the bugs on the next version.
+
 ![Hot-Fix](https://raw.githubusercontent.com/VelandelStudio/EnvironementPJV/master/WikiImages/HotFixBranch.png)
