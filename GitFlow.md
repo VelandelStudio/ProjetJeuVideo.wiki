@@ -35,6 +35,12 @@ As you can see, this is an indispensable branch for the good progress of our pro
 
 ## 3. Features Branch
 
+The Feature branches (and yes, because they can be more than one), group all the branches whose development is in progress. As we saw in the previous part, they all come from the same base, the Develop branch.
+
+In order to organize the project as much as possible and not to encroach on the work of his colleagues, Feature branches are created. They are based on the tasks of the current sprint. They only deal with one aspect at a time. The end of the development of the feature involves a Pull Request and after validation, the closure of the branch.
+
+Their implementations are simple. At first, just push from the Develop branch to create the feature of your choice. After the development, the content of the branch is pull on the Develop, bringing its package of novelty.
+
 ![New features](https://raw.githubusercontent.com/VelandelStudio/EnvironementPJV/master/WikiImages/FeaturesBranch.png)
 
 ## 4. Release Branch
