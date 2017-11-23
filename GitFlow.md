@@ -55,6 +55,8 @@ The practice is just as simple, always from the Develop branch, just push the pr
 
 ## 5. Master Branch
 
+It's time to talk to you about the Master branch. An almost twin branch to the Develop. It is important to note that this is the playable branch of the project, it has all the elements required for players to enjoy the game.
+
 ![Master](https://raw.githubusercontent.com/VelandelStudio/EnvironementPJV/master/WikiImages/MasterBranch.png)
 
 ## 6. Hot-Fix Branch
