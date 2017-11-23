@@ -45,6 +45,12 @@ Their implementations are simple. At first, just push from the Develop branch to
 
 ## 4. Release Branch
 
+The Release branch is the new version branch of the project. Its role is to stick a tag with the version number on the progress of our video game.
+
+The theory is quite simple: as soon as the progress of the project is sufficiently substantial (that is to say that the Develop branch brings a lot of good novelties), the team decides to migrate this branch, bringing a version number.
+
+The practice is just as simple, always from the Develop branch, just push the project on the Release branch and indicate the version number, a number higher than the previous one.
+
 ![Release](https://raw.githubusercontent.com/VelandelStudio/EnvironementPJV/master/WikiImages/ReleaseBranch.png)
 
 ## 5. Master Branch
