@@ -57,6 +57,10 @@ The practice is just as simple, always from the Develop branch, just push the pr
 
 It's time to talk to you about the Master branch. An almost twin branch to the Develop. It is important to note that this is the playable branch of the project, it has all the elements required for players to enjoy the game.
 
+It is important to note that the Master branch also has a version number. In fact, after performing all the pre-production tests on the Release branch, the content of this branch will be merged on the other two branches (Develop and Master). This will distribute the playable version and maintain the same state of the project on the development branch for future enhancements.
+
+In conclusion, we have on the one hand the Master branch with the latest version ready to play, and on the other hand the same content (with the right to handle it) for developers.
+
 ![Master](https://raw.githubusercontent.com/VelandelStudio/EnvironementPJV/master/WikiImages/MasterBranch.png)
 
 ## 6. Hot-Fix Branch
