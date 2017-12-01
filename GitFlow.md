@@ -1,4 +1,4 @@
-# Work in progress
+# Review in Progress
 
 ## Content
 1. [General](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/GitFlow#1-general)
