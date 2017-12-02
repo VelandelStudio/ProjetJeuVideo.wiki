@@ -8,10 +8,10 @@
 5. [Return to Kanboard page](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Kanboard)
 
 ## 1. General
-This section contains advanced elements of the Kanboard. These elements are very specific and we do not use them every time. However, they are very useful to understand the different goals of a task or give critical informations to the people who are working on it.
+This section contains advanced elements of the Kanboard. These elements are very specific and we do not use them every time. However, they are very useful to understand the different goals of a task or give critical information to the people who are working on it.
 
 ## 2. Link Tasks
-Tasks can be linked to each other. In other terms, you can say that some tasks can not be realised yet because they depend on other tasks that have also not been realised yet. It is some time important to specify which tasks is linked to which one in order to prevent someone that could start the task without having all elements to finish it properly. 
+Tasks can be linked to each other. In other words, you can say that some tasks can not be completed yet because they depend on other tasks that have also not been completed yet. It is sometimes important to specify which task is linked to which one in order to prevent someone from starting the task without having all elements to finish it properly. 
 
 Most of the time, links take the form of "active - passive". 
 Let's take an example: 
@@ -23,7 +23,7 @@ There are several types of links:
 * _**Blocks / Is blocked by**_:<br>
 This link is usually used to tell that a task is blocking another one. The linked task can not be started while the other one has not been finished yet.
 * _**Duplicates / Is duplicated by**_:<br>
- This links is used to tell that a task is a copy from another one. We usually us this link on recursive tasks such as tasks associated to Weekly Meetings or Specification redaction.
+ This links is used to tell that a task is a copy from another one. We usually use this link on recursive tasks such as tasks associated to Weekly Meetings or Specification redaction.
 * _**Is a parent of / Is a child of**_:<br> 
 This link is similar to the _**Blocks / Is blocked by**_. The only difference is that the Parent task is not blocked by the development of Children and can be started at any time.
 * _**Fixes / Is fixed by**_:<br> 
@@ -38,23 +38,23 @@ To link a task to another one, just click on the arrow next to the TaskID and se
 ![Add Internal Link](https://github.com/VelandelStudio/EnvironementPJV/blob/master/WikiImages/AddInternalLink.png?raw=true)
 
 ## 3. Promote Tasks
-Promoting a task is once of the most advanced element of the Kanboard. It is something that we are doing with special tasks. When a task is promoted it means that it is a very important goal for the project and everybody should work on it. 
-Promoting a task a something we are usually doing during a weekly-meeting. 
+Promoting a task is one of the most advanced element of the Kanboard. It is something that we are doing with special tasks. When a task is promoted it means that it is a very important goal for the project and everybody should work on it. 
+Promoting a task is something we usually do during our weekly meetings. 
 
-To promote a Task, you have to use the specific internal link _**targets milestone/is a milestone of**_. The "milestone" task will be marked with a green flag that shows it is an important step for the project. These type of tasks obey to special rules:
+To promote a Task, you have to use the specific internal link _**targets milestone/is a milestone of**_. The "milestone" task will be marked with a green flag that shows it is an important step for the project. These types of tasks obey to special rules:
 
 * A milestone task is related to many other tasks.
-* Every tasks linked to the milestone must be achieved before the milestone one.
+* Every task linked to the milestone must be completed before the milestone one.
 * The milestone task corresponds to the tasks that will link all other features (Refactoring task).
 
 ## 4. Comment Tasks
-This last section is probably the easiest one but also very important. Kanboard has an integrated system of comments on every tasks. You can leave comments on a task to send a message or to tell/add something importzant to your teamates. It is one of the basic good practice in KanBoard utilisation. 
+This last section is probably the easiest one but also very important. Kanboard has an integrated system of comments on every task. You can leave comments on a task to send a message or to tell/add something important to your teammates. It is one of the basic good practice in KanBoard use. 
 
 If you want to leave a comment on a task, just click on the arrow next to the TaskID and select the _**Add a comment**_ button.
 
 ![AddComments](https://raw.githubusercontent.com/VelandelStudio/EnvironementPJV/master/WikiImages/AddComments.png)
 
-Please note that comments can be read if you click on the Task. Also, every time that you comment a task, a mail will be send to the team. This is usefull to know what is happening but use it with caution and try to not spamm your mates.
+Please note that comments can be read if you click on the Task. Also, every time you comment a task, an email will be sent to the team. This is useful to know what is happening but use it with caution and try not to spam your mates.
 
 ***
 
