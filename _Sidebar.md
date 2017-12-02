@@ -4,7 +4,7 @@
 * [Getting Started - DONE](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Getting-Started)
 * [Specifications - DONE](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Specifications)
 * [Kanboard - Review In Progress](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Kanboard)
-* [GitFlow - Review In Progress](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/GitFlow)
+* [GitFlow - DONE](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/GitFlow)
 * [Review - TODO](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Review)
 
 ## **UML**
