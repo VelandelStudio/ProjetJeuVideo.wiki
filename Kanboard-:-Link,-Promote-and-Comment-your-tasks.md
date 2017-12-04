@@ -1,5 +1,3 @@
-# Review in Progress
-
 ## Content
 1. [General](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Kanboard-:-Link%2C-Promote-and-Comment-your-tasks/#1-general)
 2. [Link Tasks](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Kanboard-:-Link%2C-Promote-and-Comment-your-tasks/#2-link-tasks)
