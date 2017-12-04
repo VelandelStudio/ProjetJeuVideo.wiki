@@ -1,5 +1,3 @@
-# Review in progress
-
 ## Content
 1. [General](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Getting-Started#1-general)
 2. [Unity & Visual Studio](https://github.com/VelandelStudio/ProjetJeuVideo/wiki/Getting-Started#2-unity--visual-studio)
