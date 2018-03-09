@@ -18,9 +18,8 @@ You can also read the UML and Concepts sections, but they are more abstract and 
 
 ## Who are we ?
 **Velandel Staff - Dev' team :**
-* DI GRANDE Fabien a.k.a. [Shuko83](https://github.com/Shuko83)
-* NAVARRO Jonathan a.k.a. [Myrilandel](https://github.com/Myrilandel)
 * STATHOPULOS Julien a.k.a. [Veltouille](https://github.com/Veltouille)
+* NAVARRO Jonathan a.k.a. [Myrilandel](https://github.com/Myrilandel)
 
 **Velandel Staff - 3D Modelers team :**
 * MERLIER Caroline a.k.a [SheeroChana](https://sketchfab.com/sheerochana)
